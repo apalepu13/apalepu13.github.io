@@ -47,10 +47,28 @@
       {
         "text": "Preprint (Physician Oversight)",
         "url": "https://arxiv.org/abs/2507.15743"
+      }
+    ],
+    "blogs": [
+      {
+        "text": "AMIE: Conversational Diagnostic AI",
+        "url": "https://research.google/blog/amie-a-research-ai-system-for-diagnostic-medical-reasoning-and-conversations/"
       },
       {
-        "text": "Google Research Blog",
-        "url": "http://research.google/blog/amie-a-research-ai-system-for-diagnostic-medical-reasoning-and-conversations/"
+        "text": "AMIE: Specialist Care",
+        "url": "https://research.google/blog/advancing-amie-towards-specialist-care-and-real-world-validation/"
+      },
+      {
+        "text": "AMIE: Multi-visit Disease Management",
+        "url": "https://research.google/blog/from-diagnosis-to-treatment-advancing-amie-for-longitudinal-disease-management/"
+      },
+      {
+        "text": "AMIE: Nationwide Randomized Study",
+        "url": "https://research.google/blog/collaborating-on-a-nationwide-randomized-study-of-ai-in-real-world-virtual-care/"
+      },
+      {
+        "text": "AMIE: Real-time Audio-visual Consultations",
+        "url": "https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations/"
       }
     ]
   },
