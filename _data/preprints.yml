@@ -1,6 +1,6 @@
 -
   title: "Towards Expert-level Medical AI for Real-time Video Consultations"
-  authors: "Mahvish Nagda*, Jihyeon Lee*, Matthew Thompson, Chunjong Park, Tim Strother, Valentin Liévin, Roma Ruparel, Akshay Goel, Teya Bergamaschi, Suhana Bedi, Meet Shah, Pavel Dubov, Liviu Panait, Toshiyuki Fukuzawa, Sam Schmidgall, Craig Schiff, Joseph Xu, Aliya Rysbek, Yana Lunts, Jan Freyberg, Rebecca Hemengway, Sunny Virmani, David Racz, Carey Radebaugh, Joëlle Barral, Kavi Goel, Dale R. Webster, Katherine Chou, Avinatan Hassidim, Yossi Matias, James Manyika, Gregory Wayne, Tao Tu, Yun Liu, Ethan Goh, Christina Chen, Ryutaro Tanno, Po-Hsuan Cameron Chen, Mike Schaekermann, Anil Palepu"
+  authors: "Mahvish Nagda*, Jihyeon Lee*, Matthew Thompson, Chunjong Park, Tim Strother, Valentin Liévin, Roma Ruparel, Akshay Goel, Teya Bergamaschi, Suhana Bedi, Meet Shah, Pavel Dubov, Liviu Panait, Toshiyuki Fukuzawa, Sam Schmidgall, Craig Schiff, Joseph Xu, Aliya Rysbek, Yana Lunts, Jan Freyberg, Rebecca Hemengway, Sunny Virmani, David Racz, Carey Radebaugh, Joëlle Barral, Kavi Goel, Dale R. Webster, Katherine Chou, Avinatan Hassidim, Yossi Matias, James Manyika, Gregory Wayne, Tao Tu, Yun Liu, Ethan Goh, Christina Chen, Ryutaro Tanno, Po-Hsuan Cameron Chen, Mike Schaekermann†, Anil Palepu†"
   year: "2026"
   date: "August 2026"
   venue: "arXiv preprint arXiv:2608.09861"
@@ -10,7 +10,7 @@
   tags: []
 -
   title: "ResidencyRL: Reinforcement Learning in Simulated Clinical Environments"
-  authors: "Valentin Liévin*, Samuel Schmidgall*, Tim Strother, Alex Bijamov, Akshay Goel, Anil Palepu, Chunjong Park, Vahid Balazadeh, Min Woo Sun, Marius Guerard, Justin Chen, Dave Steiner, Vikram Dhillon, Ibrahim Azar, Akhil Mehta, Nicholas Spetsieris, Shilpan Shah, Maen Abdelrahim, Amit Dahiya, Yun Liu, Katherine Chou, Yossi Matias, Avinatan Hassidim, Dale R. Webster, Quoc V. Le, Raia Hadsell, Joëlle Barral, Carey Radebaugh, Aleksandra Faust, Shekoofeh Azizi, Mike Schaekermann, Po-Hsuan Cameron Chen, Tao Tu, David Racz†, Lin Yang†"
+  authors: "Valentin Liévin*, Samuel Schmidgall*, Tim Strother*, Alex Bijamov, Akshay Goel, Anil Palepu, Chunjong Park, Vahid Balazadeh, Min Woo Sun, Marius Guerard, Justin Chen, Dave Steiner, Vikram Dhillon, Ibrahim Azar, Akhil Mehta, Nicholas Spetsieris, Shilpan Shah, Maen Abdelrahim, Amit Dahiya, Yun Liu, Katherine Chou, Yossi Matias, Avinatan Hassidim, Dale R. Webster, Quoc V. Le, Raia Hadsell, Joelle Barral, Carey Radebaugh, Aleksandra Faust, Shekoofeh Azizi, Mike Schaekermann, Po-Hsuan Cameron Chen, Tao Tu, David Racz†, Lin Yang†"
   year: "2026"
   date: "August 2026"
   venue: "arXiv preprint arXiv:2608.07418"
@@ -20,7 +20,7 @@
   tags: []
 -
   title: "Towards Conversational Medical AI with Eyes, Ears and a Voice"
-  authors: "Meet Shah*, Jason Gusdorf*, Anil Palepu*, Chunjong Park*, Jack W. O'Sullivan, Vishnu Ravi, Tim Strother, Pavel Dubov, Aliya Rysbek, Toshiyuki Fukuzawa, Yana Lunts, Jan Freyberg, Michael B. Chang, Aniruddh Raghu, David Stutz, Devora Berlowitz, Eliseo Papa, Taylan Cemgil, J.D. Velasquez, Jack Chen, Arthur Chen, Doug Fritz, Charlie Taylor, Katya Tregubova, Jing Rong Lim, Richard Green, Sara Mahdavi, Mahvish Nagda, Jihyeon Lee, Craig Schiff, Liviu Panait, Sukhdeep Singh, Valentin Liévin, David G.T. Barrett, Hannah Gladman, Anna Cupani, Francesca Pietra, Uchechi Okereke, Katherine Tong, Clemens Meyer, Erwan Rolland, Mili Sanwalka, Michael D. Howell, Shixiang Shane Gu, Bibo Xu, Euan A. Ashley, S.M. Eslami, Gregory Wayne, Pushmeet Kohli, Vivek Natarajan, Adam Rodman, Alan Karthikesalingam†, Ryutaro Tanno†"
+  authors: "Meet Shah*, Jason Gusdorf*, Anil Palepu*, Chunjong Park*, Jack W. O'Sullivan, Vishnu Ravi, Tim Strother, Pavel Dubov, Aliya Rysbek, Toshiyuki Fukuzawa, Yana Lunts, Jan Freyberg, Michael B. Chang, Aniruddh Raghu, David Stutz, Devora Berlowitz, Eliseo Papa, Taylan Cemgil, JD Velasquez, Jack Chen, Arthur Chen, Doug Fritz, Charlie Taylor, Katya Tregubova, Jing Rong Lim, Richard Green, Sara Mahdavi, Mahvish Nagda, Jihyeon Lee, Craig Schiff, Liviu Panait, Sukhdeep Singh, Valentin Liévin, David G. T. Barrett, Hannah Gladman, Anna Cupani, Francesca Pietra, Uchechi Okereke, Katherine Tong, Clemens Meyer, Erwan Rolland, Mili Sanwalka, Michael D. Howell, Shixiang Shane Gu, Bibo Xu, Euan A. Ashley, S. M. Ali Eslami, Gregory Wayne, Pushmeet Kohli, Vivek Natarajan, Adam Rodman, Alan Karthikesalingam†, Ryutaro Tanno†"
   year: "2026"
   date: "May 2026"
   venue: "arXiv preprint arXiv:2605.09272"
@@ -30,7 +30,7 @@
   tags: []
 -
   title: "A Prospective Clinical Feasibility Study of a Conversational Diagnostic AI in an Ambulatory Primary Care Clinic"
-  authors: "Anil Palepu*, Mike Schaekermann*, Tao Tu*, et al."
+  authors: "Peter Brodeur*, Jacob M. Koshy*, Anil Palepu*, Khaled Saab*, Ava Homiar, Roma Ruparel, Charles Wu, Ryutaro Tanno, Joseph Xu, Amy Wang, David Stutz, Wei-Hung Weng, Hannah M. Ferrera, David Barrett, Lindsey Crowley, Jihyeon Lee, Spencer E. Rittner, Ellery Wulczyn, Selena K. Zhang, Elahe Vedadi, Christine G. Kohn, Kavita Kulkarni, Vinay Kadiyala, Sara Mahdavi, Wendy Du, Jessica M. Williams, David Feinbloom, Renee Wong, Tao Tu, Petar Sirkovic, Alessio Orlandi, Christopher Semturs, Yun Liu, Juraj Gottweis, Dale R. Webster, Joëlle Barral, Katherine Chou, Pushmeet Kohli, Avinatan Hassidim, Yossi Matias, James Manyika, Rob Fields, Jonathan X. Li, Marc L. Cohen, Vivek Natarajan†, Mike Schaekermann†, Alan Karthikesalingam†, Adam Rodman†"
   year: "2026"
   date: "March 2026"
   venue: "arXiv preprint arXiv:2603.08448"
@@ -40,12 +40,12 @@
   tags: []
 -
   title: "MedGemma 1.5 Technical Report"
-  authors: "Google Research & DeepMind, including Anil Palepu"
+  authors: "Andrew Sellergren*, Chufan Gao*, Fereshteh Mahvar, Timo Kohlberger, Fayaz Jamil, Madeleine Traverse, Alberto Tono, Bashir Sadjad, Lin Yang, Charles Lau, Liron Yatziv, Tiffany Chen, Bram Sterling, Kenneth Philbrick, Richa Tiwari, Yun Liu, Madhuram Jajoo, Chandrashekar Sankarapu, Swapnil Vispute, Harshad Purandare, Abhishek Bijay Mishra, Sam Schmidgall, Tao Tu, Anil Palepu, Chunjong Park, Tim Strother, Rahul Thapa, Yong Cheng, Preeti Singh, Kat Black, Yossi Matias, Katherine Chou, Avinatan Hassidim, Kavi Goel, Joelle Barral, Tris Warkentin, Shravya Shetty, Dale Webster, Sunny Virmani, David F. Steiner, Can Kirmizibayrak, Daniel Golden"
   year: "2026"
   date: "April 2026"
-  venue: "arXiv Technical Report"
-  link: "https://arxiv.org/abs/2604.03211"
-  pdf: "https://arxiv.org/pdf/2604.03211"
+  venue: "arXiv preprint arXiv:2604.05081"
+  link: "https://arxiv.org/abs/2604.05081"
+  pdf: "https://arxiv.org/pdf/2604.05081"
   abstract: "Technical report on MedGemma 1.5, open lightweight foundation models specialized for medicine through extensive multi-stage medical domain tuning, clinical instruction tuning, and clinical preference alignment."
   tags: []
 -
@@ -60,7 +60,7 @@
   tags: []
 -
   title: "Towards Physician-Centered Oversight of Conversational Diagnostic AI"
-  authors: "Anil Palepu*, Mike Schaekermann*, Tao Tu*, Alan Karthikesalingam, Vivek Natarajan, et al."
+  authors: "Elahe Vedadi*, David Barrett*, Natalie Harris, Ellery Wulczyn, Shashir Reddy, Roma Ruparel, Mike Schaekermann, Tim Strother, Ryutaro Tanno, Yash Sharma, Jihyeon Lee, Cían Hughes, Dylan Slack, Anil Palepu, Jan Freyberg, Khaled Saab, Valentin Liévin, Wei-Hung Weng, Tao Tu, Yun Liu, Nenad Tomasev, Kavita Kulkarni, S. Sara Mahdavi, Kelvin Guu, Joëlle Barral, Dale R. Webster, James Manyika, Avinatan Hassidim, Katherine Chou, Yossi Matias, Pushmeet Kohli, Adam Rodman, Vivek Natarajan, Alan Karthikesalingam, David Stutz"
   year: "2025"
   date: "July 2025"
   venue: "arXiv preprint arXiv:2507.15743"
@@ -70,7 +70,7 @@
   tags: []
 -
   title: "Towards an AI Co-Scientist"
-  authors: "Google DeepMind Co-Scientist Team (including Anil Palepu)"
+  authors: "Juraj Gottweis*, Wei-Hung Weng*, Alexander Daryin*, Tao Tu*, Anil Palepu*, Petar Sirkovic, Artiom Myaskovsky, Felix Weissenberger, Keran Rong, Ryutaro Tanno, Khaled Saab, Dan Popovici, Jacob Blum, Fan Zhang, Katherine Chou, Avinatan Hassidim, Burak Gokturk, Amin Vahdat, Pushmeet Kohli, Yossi Matias, Andrew Carroll, Kavita Kulkarni, Nenad Tomašev, Yuan Guan, Vikram Dhillon, Eeshit Dhaval Vaishnav, Byron Lee, Tiago R. D. Costa, José R. Penadés, Gary Peltz, Yunhan Xu, Annalisa Pawlosky, Alan Karthikesalingam†, Vivek Natarajan†"
   year: "2025"
   date: "February 2025"
   venue: "arXiv preprint arXiv:2502.17419"
@@ -80,7 +80,7 @@
   tags: []
 -
   title: "Towards Democratization of Subspeciality Medical Expertise"
-  authors: "Anil Palepu*, Khaled Saab*, Tao Tu*, Mike Schaekermann, et al."
+  authors: "Jack W. O'Sullivan*, Anil Palepu*, Khaled Saab*, Wei-Hung Weng, Yong Cheng, Emily Chu, Yaanik Desai, Aly Elezaby, Daniel Seung Kim, Roy Lan, Wilson Tang, Natalie Tapaskar, Victoria Parikh, Sneha S. Jain, Kavita Kulkarni, Philip Mansfield, Dale Webster, Juraj Gottweis, Joelle Barral, Mike Schaekermann, Ryutaro Tanno, S. Sara Mahdavi, Vivek Natarajan, Alan Karthikesalingam, Euan Ashley†, Tao Tu†"
   year: "2024"
   date: "October 2024"
   venue: "arXiv preprint arXiv:2410.03741"
@@ -90,7 +90,7 @@
   tags: []
 -
   title: "Capabilities of Gemini Models in Medicine"
-  authors: "Google Research & DeepMind Team, including Anil Palepu"
+  authors: "Khaled Saab*, Tao Tu*, Wei-Hung Weng*, Ryutaro Tanno*, David Stutz*, Ellery Wulczyn*, Fan Zhang, Tim Strother, Chunjong Park, Elahe Vedadi, Juanma Zambrano Chaves, Szu-Yeu Hu, Mike Schaekermann, Aishwarya Kamath, Yong Cheng, David G. T. Barrett, Cathy Cheung, Basil Mustafa, Anil Palepu, Daniel McDuff, Le Hou, Tomer Golany, Luyang Liu, Jean-baptiste Alayrac, Neil Houlsby, Nenad Tomasev, Jan Freyberg, Charles Lau, Jonas Kemp, Jeremy Lai, Shekoofeh Azizi, Kimberly Kanada, SiWai Man, Kavita Kulkarni, Ruoxi Sun, Siamak Shakeri, Luheng He, Ben Caine, Albert Webson, Natasha Latysheva, Melvin Johnson, Philip Mansfield, Jian Lu, Ehud Rivlin, Jesper Anderson, Bradley Green, Renee Wong, Jonathan Krause, Jonathon Shlens, Ewa Dominowska, S. M. Ali Eslami, Katherine Chou, Claire Cui, Oriol Vinyals, Koray Kavukcuoglu, James Manyika, Jeff Dean, Demis Hassabis, Yossi Matias, Dale Webster, Joelle Barral, Greg Corrado, Christopher Semturs, S. Sara Mahdavi, Juraj Gottweis, Alan Karthikesalingam†, Vivek Natarajan†"
   year: "2024"
   date: "April 2024"
   venue: "arXiv preprint arXiv:2404.18416"
@@ -100,7 +100,7 @@
   tags: []
 -
   title: "Towards Accurate Differential Diagnosis with Large Language Models"
-  authors: "Anil Palepu*, Samuel Flament*, Tao Tu*, Mike Schaekermann*, et al."
+  authors: "Daniel McDuff*, Mike Schaekermann*, Tao Tu*, Anil Palepu*, Amy Wang, Jake Garrison, Karan Singhal, Yash Sharma, Shekoofeh Azizi, Kavita Kulkarni, Le Hou, Yong Cheng, Yun Liu, S. Sara Mahdavi, Sushant Prakash, Anupam Pathak, Christopher Semturs, Shwetak Patel, Dale R. Webster, Ewa Dominowska, Juraj Gottweis, Joelle Barral, Katherine Chou, Greg S. Corrado, Yossi Matias, Jake Sunshine, Alan Karthikesalingam†, Vivek Natarajan†"
   year: "2023"
   date: "November 2023"
   venue: "arXiv preprint arXiv:2312.00164"
