@@ -108,7 +108,7 @@
   tags: []
 -
   title: "NeoCLIP: A Self-Supervised Foundation Model for the Interpretation of Neonatal Radiographs"
-  authors: "Yixuan Huang*, Puneet Sharma*, Anil Palepu*, Nathaniel Greenbaum, Andrew Beam†, Kristyn Beam†"
+  authors: "Yixuan Huang*, Puneet Sharma*, Anil Palepu, Nathaniel Greenbaum, Andrew Beam†, Kristyn Beam†"
   year: "2024"
   date: "December 2024"
   venue: "medRxiv preprint 10.1101/2024.12.03.24318410"
