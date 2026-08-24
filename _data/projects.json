@@ -104,18 +104,6 @@
       {
         "text": "ICML Workshop (Conformal QA)",
         "url": "https://arxiv.org/abs/2305.18404"
-      },
-      {
-        "text": "GitHub (TIER)",
-        "url": "https://github.com/apalepu13/TIER_Regularized_CLIP"
-      },
-      {
-        "text": "GitHub (Conformal CLIP)",
-        "url": "https://github.com/apalepu13/Conformal_CLIP"
-      },
-      {
-        "text": "GitHub (Shortcut Robustness)",
-        "url": "https://github.com/apalepu13/CNN_CLIP_Shortcut_Feature_Reliance"
       }
     ]
   },
