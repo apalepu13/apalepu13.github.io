@@ -1,14 +1,14 @@
 -
   id: "amie"
-  title: "AMIE: Conversational Diagnostic Medical AI & Multi-Agent Reasoning"
+  title: "AMIE: Conversational Diagnostic Medical AI"
   category: "Medical LLMs & Clinical Agents"
   period: "2023 - Present"
-  affiliation: "Google DeepMind / Harvard-MIT HST"
-  summary: "Co-led research developing and evaluating AMIE (Articulate Medical Intelligence Explorer), an LLM-based conversational AI designed for diagnostic dialogue, clinical history taking, multimodal reasoning, and subspecialty decision support."
+  affiliation: "Google"
+  summary: "Co-led multiple research studies developing and evaluating AMIE (Articulate Medical Intelligence Explorer), an LLM-based conversational AI designed for diagnostic dialogue, multimodal reasoning, and specialty management."
   details:
-    - "Developed self-play dialogue simulations and clinical alignment mechanisms to train empathetic, medically grounded conversational agents."
-    - "Conducted extensive double-blind randomized clinical evaluations comparing AMIE against board-certified primary care physicians across thousands of clinical vignettes."
-    - "Extended capabilities to multimodal inputs (dermatology, radiology, ECGs) and real-time telemedical video consultation settings."
+    - "Designed synthetic dialogue simulation environments to train and evaluate medical agents."
+    - "Developed multi-agent systems which balance conversational fluidity and accurate clinical reasoning and audio-visual perception."
+    - "Conducted evaluation studies to understand the performance of medical AI systems like AMIE on the spectrum from simulated evaluations to randomized studies with patient actors to real-world studies with patients."
   links:
     -
       text: "Nature Paper"
