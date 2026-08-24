@@ -13,15 +13,47 @@
     ],
     "links": [
       {
-        "text": "Nature Paper",
+        "text": "Nature (AMIE Core)",
         "url": "https://www.nature.com/articles/s41586-024-08000-0"
       },
       {
-        "text": "Nature Medicine",
+        "text": "Nature (Differential Diagnosis)",
+        "url": "https://www.nature.com/articles/s41586-025-08869-4"
+      },
+      {
+        "text": "Nature (Disease Management)",
+        "url": "https://www.nature.com/articles/s41586-026-10764-5"
+      },
+      {
+        "text": "Nature Medicine (Multimodal AMIE)",
         "url": "https://www.nature.com/articles/s41591-026-04371-0"
       },
       {
-        "text": "Google Blog",
+        "text": "Nature Medicine (Cardiology Care)",
+        "url": "https://www.nature.com/articles/s41591-025-04190-9"
+      },
+      {
+        "text": "NEJM AI (Oncology Care)",
+        "url": "https://ai.nejm.org/doi/abs/10.1056/AIcs2500025"
+      },
+      {
+        "text": "Preprint (Primary Care Feasibility)",
+        "url": "https://arxiv.org/abs/2603.08448"
+      },
+      {
+        "text": "Preprint (Audio-Visual AMIE)",
+        "url": "https://arxiv.org/abs/2605.09272"
+      },
+      {
+        "text": "Preprint (Video Consultations)",
+        "url": "https://arxiv.org/abs/2608.09861"
+      },
+      {
+        "text": "Preprint (Physician Oversight)",
+        "url": "https://arxiv.org/abs/2507.15743"
+      },
+      {
+        "text": "Google Research Blog",
         "url": "http://research.google/blog/amie-a-research-ai-system-for-diagnostic-medical-reasoning-and-conversations/"
       }
     ]
