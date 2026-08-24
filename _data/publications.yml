@@ -7,9 +7,8 @@
   doi: "10.1038/s41586-026-10764-5"
   abstract: "We present an interactive conversational AI system designed for longitudinal disease management, evaluating its communication, clinical guidance, and safety across multi-turn chronic disease care scenarios."
   tags:
+    - "Journal"
     - "Nature"
-    - "Disease Management"
-    - "Conversational AI"
 -
   title: "Advancing Conversational Diagnostic AI with Multimodal Reasoning"
   authors: "Ryutaro Tanno*, Khaled Saab*, Jan Freyberg*, Chunjong Park*, Tim Strother*, Yong Cheng, Wei-Hung Weng, David Barrett, David Stutz, Nenad Tomasev, Anil Palepu, Valentin Liévin, Yash Sharma, Abdullah Ahmed, Elahe Vedadi, Roma Ruparel, Kimberly Kanada, Cian Hughes, Yun Liu, Geoff Brown, Yang Gao, Sean Li, S. Sara Mahdavi, James Manyika, Katherine Chou, Yossi Matias, Avinatan Hassidim, Dale Webster, Pushmeet Kohli, Ali Eslami, Joelle Barral, Adam Rodman, Vivek Natarajan, Mike Schaekermann†, Tao Tu†, Alan Karthikesalingam†"
@@ -19,9 +18,8 @@
   doi: "10.1038/s41591-026-04371-0"
   abstract: "Extends conversational diagnostic AI to interpret multimodal medical artifacts—including dermatology photos, chest radiographs, and ECGs—within diagnostic dialogues with simulated patients and clinicians."
   tags:
+    - "Journal"
     - "Nature Medicine"
-    - "Multimodal AI"
-    - "Diagnostic Reasoning"
 -
   title: "Genetic Diagnosis and Discovery Enabled by Large Language Models"
   authors: "Tao Tu*, Khaled Saab*, Weida Liu*, Zhouqing Fang*, Zhuanfen Cheng*, Svetolik Spasic, Maja Djurisic, Hiroaki Mohri, Wenlong Ren, Anil Palepu, Juraj Gottweis, Alan Karthikesalingam, Kavita Kulkarni, Annalisa Pawlosky, Devon Bonner, Elijah Kravets, Shruti Marwaha, Hector R. Mendez, Matthew T. Wheeler, Jonathan A. Bernstein, Undiagnosed Diseases Network, Cheng‐Yu Tsai, Chen‐Chi Wu, Konstantina M. Stankovic, Vivek Natarajan†, Gary Peltz†"
@@ -31,9 +29,8 @@
   doi: "10.1002/advs.202518656"
   abstract: "Demonstrates the efficacy of large language models in solving complex genetic diagnostic dilemmas and accelerating gene-disease discovery by synthesizing clinical phenotypes with genomics literature."
   tags:
+    - "Journal"
     - "Advanced Science"
-    - "Genomics"
-    - "Medical AI"
 -
   title: "A Large Language Model for Complex Cardiology Care"
   authors: "Google Health & DeepMind Research Team, including Anil Palepu"
@@ -43,9 +40,8 @@
   doi: "10.1038/s41591-025-04190-9"
   abstract: "Demonstrates that specialized LLM systems can augment specialist-level clinical decision-making in cardiology, evaluated across intricate cardiovascular case vignettes."
   tags:
+    - "Journal"
     - "Nature Medicine"
-    - "Cardiology"
-    - "Clinical AI"
 -
   title: "AI‐Assisted Drug Re‐Purposing for Human Liver Fibrosis"
   authors: "Weida Liu*, Tao Tu*, Khaled Saab*, Anil Palepu, et al."
@@ -55,9 +51,8 @@
   doi: "10.1002/advs.202508751"
   abstract: "Applies an AI-driven hypothesis generation and computational drug repurposing pipeline to identify therapeutic candidates for human liver fibrosis, validated through multi-omics profiling."
   tags:
+    - "Journal"
     - "Advanced Science"
-    - "Drug Discovery"
-    - "Computational Biology"
 -
   title: "Exploring Large Language Models for Specialist-Level Oncology Care"
   authors: "Tao Tu*, Khaled Saab*, Anil Palepu*, Mike Schaekermann*, et al."
@@ -67,9 +62,8 @@
   doi: "10.1056/AIcs2500025"
   abstract: "Evaluates LLMs against subspecialist breast oncologists on management recommendations, guideline adherence, and complex treatment sequencing in multidisciplinary oncology tumor boards."
   tags:
+    - "Journal"
     - "NEJM AI"
-    - "Oncology"
-    - "Clinical Decision Support"
 -
   title: "NeoCLIP: A Self-Supervised Foundation Model for the Interpretation of Neonatal Radiographs"
   authors: "Addison Gearhart*, Anil Palepu*, Cindy Wang, Joshua Mayourian, Kristyn Beam, Philip Levy, Andrew Beam"
@@ -79,9 +73,8 @@
   doi: "10.1038/s41746-025-01922-6"
   abstract: "Develops NeoCLIP, a contrastive vision-language foundation model tailored for neonatal intensive care unit (NICU) radiographs and clinical notes, setting new state-of-the-art zero-shot performance."
   tags:
+    - "Journal"
     - "NPJ Digital Medicine"
-    - "Neonatology"
-    - "Vision-Language"
 -
   title: "Development and Validation of a Novel Deep Learning Model to Predict Pharmacologic Closure of Patent Ductus Arteriosus in Premature Infants"
   authors: "Puneet Sharma, Addison Gearhart, Guangze Luo, Anil Palepu, Cindy Wang, Joshua Mayourian, Kristyn Beam, Fotios Spyropoulos, Andrew J. Powell, Philip Levy, Andrew Beam"
@@ -91,9 +84,8 @@
   doi: "10.1016/j.echo.2025.04.012"
   abstract: "Develops a multimodal deep learning model integrating echocardiogram dynamics and bedside clinical vitals to predict successful pharmacologic closure of patent ductus arteriosus (PDA)."
   tags:
+    - "Journal"
     - "JASE"
-    - "Pediatrics"
-    - "Deep Learning"
 -
   title: "Towards Conversational Diagnostic Artificial Intelligence (AMIE)"
   authors: "Tao Tu*, Mike Schaekermann*, Anil Palepu*, Khaled Saab*, Jan Freyberg*, Ryutaro Tanno*, Amy Wang, Brenna Li, Mohamed Amin, Yong Cheng, Elahe Vedadi, Nenad Tomasev, Shekoofeh Azizi, Karan Singhal, Le Hou, Albert Webson, Kavita Kulkarni, S. Sara Mahdavi, Christopher Semturs, Juraj Gottweis, Joelle Barral, Katherine Chou, Greg S. Corrado, Yossi Matias, Alan Karthikesalingam†, Vivek Natarajan†"
@@ -103,10 +95,8 @@
   doi: "10.1038/s41586-024-08000-0"
   abstract: "Introduces AMIE (Articulate Medical Intelligence Explorer), a research AI system for diagnostic medical reasoning and conversations, showing competitive diagnostic accuracy and empathetic dialogue compared to primary care physicians."
   tags:
+    - "Journal"
     - "Nature"
-    - "AMIE"
-    - "Conversational AI"
-    - "Medical LLM"
 -
   title: "Towards Generalist Biomedical AI (Med-PaLM M)"
   authors: "Tao Tu*, Shekoofeh Azizi*, Danny Driscoll*, Nitin Patel*, Mohamed Eslami*, Karan Singhal, Yong Cheng, Christopher Pham, Andrew Dai, Anil Palepu, ... Vivek Natarajan†"
@@ -116,9 +106,8 @@
   doi: "10.1038/s41586-023-06291-2"
   abstract: "Presents Med-PaLM M, the first demonstration of a single generalist biomedical AI model that can flexibly interpret multimodal biomedical data including clinical language, imaging, and genomics."
   tags:
+    - "Journal"
     - "Nature"
-    - "Med-PaLM M"
-    - "Multimodal AI"
 -
   title: "TIER: Text-Image Entropy Regularization for Medical CLIP-Style Models"
   authors: "Anil Palepu, Andrew Beam"
@@ -129,9 +118,8 @@
   pdf: "/papers/TIER_2023.pdf"
   abstract: "Introduces an entropy-based regularization penalty on pairwise patch-token similarity matrices to prevent over-smoothing and encourage fine-grained alignment in medical vision-language models."
   tags:
+    - "Conference"
     - "MLHC"
-    - "CLIP"
-    - "Self-Supervised Learning"
 -
   title: "Assessment of ChatGPT Success with Specialty Medical Knowledge Using Anaesthesiology Board Examination Practice Questions"
   authors: "Benjamin Kompa, Kathryn Grace Kompa, Anil Palepu, Andrew L. Beam"
@@ -141,9 +129,8 @@
   doi: "10.1016/j.bja.2023.04.032"
   abstract: "Evaluated the baseline capabilities and hallucination rates of early LLMs on complex anaesthesiology specialty examination practice questions."
   tags:
-    - "BJA"
-    - "Medical Benchmarking"
-    - "LLMs"
+    - "Journal"
+    - "British Journal of Anaesthesia"
 -
   title: "Conformal Prediction with Large Language Models for Multi-Choice Question Answering"
   authors: "Bhawesh Kumar, Charles Lu, Gauri Gupta, Anil Palepu, David Bellamy, Ramesh Raskar, Andrew Beam"
@@ -153,9 +140,8 @@
   pdf: "/papers/Conformal_LLM.pdf"
   abstract: "Explores split conformal prediction to generate finite-sample statistically valid prediction sets with LLMs on multiple-choice medical question answering."
   tags:
+    - "Conference"
     - "ICML"
-    - "Conformal Prediction"
-    - "Uncertainty"
 -
   title: "Towards Reliable Zero-Shot Classification in Self-Supervised Models with Conformal Prediction"
   authors: "Bhawesh Kumar, Anil Palepu, Rudraksh Tuwani, Andrew Beam"
@@ -166,9 +152,8 @@
   code: "https://github.com/apalepu13/Conformal_CLIP"
   abstract: "Develops a conformal prediction procedure for CLIP models, introducing non-conformity scores to assess whether a given test prompt may be reliably used for zero-shot diagnosis."
   tags:
+    - "Conference"
     - "NeurIPS"
-    - "Conformal Prediction"
-    - "Zero-Shot CLIP"
 -
   title: "Self-Supervision on Images and Text Reduces Reliance on Visual Shortcut Features"
   authors: "Anil Palepu, Andrew L. Beam"
@@ -179,9 +164,8 @@
   code: "https://github.com/apalepu13/CNN_CLIP_Shortcut_Feature_Reliance"
   abstract: "Demonstrates that vision-language self-supervision significantly reduces model reliance on spurious correlations and visual shortcuts (e.g. hospital watermarks) compared to supervised CNNs."
   tags:
+    - "Conference"
     - "ICML"
-    - "Robustness"
-    - "Shortcut Learning"
 -
   title: "Artificial Intelligence Based on Machine Learning in Pharmacovigilance: A Scoping Review"
   authors: "Benjamin Kompa, Joe B. Hakim, Anil Palepu, Kathryn Grace Kompa, Michael Smith, Paul A. Bain, Stephen Woloszynek, Jeffery L. Painter, Andrew Bate, Andrew L. Beam"
@@ -192,9 +176,8 @@
   pdf: "/papers/kompa2022.pdf"
   abstract: "Comprehensive scoping review evaluating machine learning applications across adverse drug event detection, signal detection, and pharmacovigilance surveillance systems."
   tags:
+    - "Journal"
     - "Drug Safety"
-    - "Pharmacovigilance"
-    - "Scoping Review"
 -
   title: "Digital Signatures for Early Traumatic Brain Injury Outcome Prediction in the Intensive Care Unit"
   authors: "Anil K. Palepu, Aditya Murali, Jenna L. Ballard, Robert Li, Samiksha Ramesh, Hieu Nguyen, Hanbiehn Kim, Sridevi Sarma, Jose I. Suarez, Robert D. Stevens"
@@ -205,9 +188,8 @@
   pdf: "/papers/palepu2021.pdf"
   abstract: "Leveraged first-day physiological dynamics, continuous vitals, and lab biomarkers in the ICU to construct predictive signatures for 6-month functional outcomes and mortality in severe TBI."
   tags:
+    - "Journal"
     - "Scientific Reports"
-    - "Critical Care"
-    - "TBI"
 -
   title: "Establishing a Quantitative Endpoint for Transarterial Embolization from Real-Time Pressure Measurements"
   authors: "Prateek C. Gowda*, Victoria X. Chen*, Miguel C. Sobral, Taylor L. Bobrow, Tatiana Gelaf Romer, Anil K. Palepu, Joanna Y. Guo, Dohyung J. Kim, Andrew S. Tsai, Steven Chen, Clifford R. Weiss, Nicholas J. Durr"
@@ -218,9 +200,8 @@
   pdf: "/papers/gowda2021.pdf"
   abstract: "Introduced a novel pressure-sensing catheter system (EmboQuant) to quantify intra-arterial pressure changes in real time, preventing dangerous off-target non-target embolization."
   tags:
-    - "ASME"
-    - "Medical Device"
-    - "Interventional Radiology"
+    - "Journal"
+    - "ASME J Med Dev"
 -
   title: "Evaluating Invasive EEG Implantations with Structural Imaging Data and Functional Scalp EEG Recordings from Epilepsy Patients"
   authors: "Anil Palepu, Adam Li, Zachary Fitzgerald, Katherine Hu, Julia Costacurta, Juan Bulacio, Jorge Martinez-Gonzalez, Sridevi V. Sarma"
@@ -231,9 +212,8 @@
   pdf: "/papers/palepu2019.pdf"
   abstract: "Demonstrates concordance between pre-surgical non-invasive scalp EEG source localization and surgical resection outcomes in medically refractory focal epilepsy."
   tags:
+    - "Conference"
     - "IEEE EMBC"
-    - "Epilepsy"
-    - "Signal Processing"
 -
   title: "Automating Interictal Spike Detection: Revisiting a Simple Threshold Rule"
   authors: "Anil Palepu, S. Premanathan, Feraz Azhar, Martina Vendrame, Tobias Loddenkemper, Claus Reinsberger, Gabriel Kreiman, Kimberly A. Parkerson, Sridevi Sarma, William S. Anderson"
@@ -244,6 +224,5 @@
   pdf: "/papers/palepu2018.pdf"
   abstract: "Evaluates robust, energy-efficient signal processing algorithms for intracranial EEG interictal spike detection, providing baseline performance benchmarks for neuro-monitoring implants."
   tags:
+    - "Conference"
     - "IEEE EMBC"
-    - "Neuroengineering"
-    - "EEG"

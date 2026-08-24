@@ -35,14 +35,6 @@ active_tab: preprints
         {{ paper.venue }} &middot; <span style="color: var(--primary-accent); font-weight: 500;">{{ paper.date }}</span>
       </div>
 
-      {% if paper.tags %}
-      <div class="paper-badges">
-        {% for tag in paper.tags %}
-          <span class="badge">{{ tag }}</span>
-        {% endfor %}
-      </div>
-      {% endif %}
-
       {% if paper.abstract %}
       <p class="paper-abstract">{{ paper.abstract }}</p>
       {% endif %}
