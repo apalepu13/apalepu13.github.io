@@ -95,6 +95,17 @@
     - "Journal"
     - "JASE"
 -
+  title: "Towards Accurate Differential Diagnosis with Large Language Models"
+  authors: "Daniel McDuff*, Mike Schaekermann*, Tao Tu*, Anil Palepu*, Amy Wang, Jake Garrison, Karan Singhal, Yash Sharma, Shekoofeh Azizi, Kavita Kulkarni, Le Hou, Yong Cheng, Yun Liu, S. Sara Mahdavi, Sushant Prakash, Anupam Pathak, Christopher Semturs, Shwetak Patel, Dale R. Webster, Ewa Dominowska, Juraj Gottweis, Joelle Barral, Katherine Chou, Greg S. Corrado, Yossi Matias, Jake Sunshine†, Alan Karthikesalingam†, Vivek Natarajan†"
+  year: "2025"
+  venue: "Nature, 642, 451–457"
+  link: "https://www.nature.com/articles/s41586-025-08869-4"
+  doi: "10.1038/s41586-025-08869-4"
+  pdf: "https://arxiv.org/pdf/2312.00164"
+  tags:
+    - "Journal"
+    - "Nature"
+-
   title: "Towards Conversational Diagnostic Artificial Intelligence (AMIE)"
   authors: "Tao Tu*, Mike Schaekermann*, Anil Palepu*, Khaled Saab, Jan Freyberg, Ryutaro Tanno, Amy Wang, Brenna Li, Mohamed Amin, Yong Cheng, Elahe Vedadi, Nenad Tomasev, Shekoofeh Azizi, Karan Singhal, Le Hou, Albert Webson, Kavita Kulkarni, S. Sara Mahdavi, Christopher Semturs, Juraj Gottweis, Joelle Barral, Katherine Chou, Greg S. Corrado, Yossi Matias, Alan Karthikesalingam†, Vivek Natarajan†"
   year: "2025"
