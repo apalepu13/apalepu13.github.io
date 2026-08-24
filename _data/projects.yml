@@ -104,10 +104,8 @@
   category: "Computer Vision & Perioperative Informatics"
   period: "2019 - 2020"
   affiliation: "Johns Hopkins Hospital"
-  summary: "Engineered a CNN-based perioperative video analysis pipeline to track surgical instruments during procedures, identifying unused tray instruments to reduce hospital sterilization overhead and prevent retained foreign objects."
-  details:
-    - "Integrated optical flow temporal smoothing and spatio-temporal logic post-processing, cutting manual annotation needs by over 90%."
-    - "Collaborated with surgical scrub nurses and hospital administrators to evaluate operational workflow savings ($1.2M+ projected per hospital)."
+  summary: "Engineered a CNN-based perioperative video analysis pipeline to track surgical instruments during procedures, identifying unused tray instruments to reduce hospital sterilization overhead and prevent retained foreign objects. Implemented optical flow-based post-processing to cut manual annotation needs by over 90%."
+  details: []
   image: "/assets/img/monitor.gif"
   image_caption: "Real-time surgical instrument detection and tracking system."
   links: []
