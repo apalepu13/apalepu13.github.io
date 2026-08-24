@@ -68,8 +68,8 @@ layout: default
       <a href="{{ "/projects/" | prepend: site.baseurl }}" class="nav-tab-item {% if page.active_tab == 'projects' or page.url contains '/projects/' %}active{% endif %}">
         <i class="fa-solid fa-laptop-code" style="margin-right: 6px;"></i>Projects
       </a>
-      <a href="{{ "/cv/" | prepend: site.baseurl }}" class="nav-tab-item {% if page.active_tab == 'cv' or page.url contains '/cv/' %}active{% endif %}">
-        <i class="fa-solid fa-file-invoice" style="margin-right: 6px;"></i>CV
+      <a href="{{ "/experience/" | prepend: site.baseurl }}" class="nav-tab-item {% if page.active_tab == 'experience' or page.url contains '/experience/' or page.active_tab == 'cv' or page.url contains '/cv/' %}active{% endif %}">
+        <i class="fa-solid fa-briefcase" style="margin-right: 6px;"></i>Experience
       </a>
     </nav>
 
