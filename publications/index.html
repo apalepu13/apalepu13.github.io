@@ -47,10 +47,6 @@ active_tab: publications
       </div>
       {% endif %}
 
-      {% if paper.abstract %}
-      <p class="paper-abstract">{{ paper.abstract }}</p>
-      {% endif %}
-
       <div class="paper-actions">
         {% if paper.link %}
         <a href="{{ paper.link }}" target="_blank" rel="noopener noreferrer" class="btn-action btn-primary-action">
