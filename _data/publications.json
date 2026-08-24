@@ -10,7 +10,8 @@
     "tags": [
       "Journal",
       "Nature"
-    ]
+    ],
+    "pdf": "https://arxiv.org/pdf/2503.06074"
   },
   {
     "title": "Advancing Conversational Diagnostic AI with Multimodal Reasoning",
@@ -23,7 +24,8 @@
     "tags": [
       "Journal",
       "Nature Medicine"
-    ]
+    ],
+    "pdf": "https://assets-eu.researchsquare.com/files/rs-6713863/v1_covered_dec7b720-f9e2-4363-bd62-f81a3954335d.pdf"
   },
   {
     "title": "A Large Language Model for Complex Cardiology Care",
@@ -36,7 +38,8 @@
     "tags": [
       "Journal",
       "Nature Medicine"
-    ]
+    ],
+    "pdf": null
   },
   {
     "title": "Genetic Diagnosis and Discovery Enabled by Large Language Models",
@@ -49,7 +52,8 @@
     "tags": [
       "Journal",
       "Advanced Science"
-    ]
+    ],
+    "pdf": "https://www.biorxiv.org/content/10.1101/2023.11.12.566736v1.full.pdf"
   },
   {
     "title": "AI\u2010Assisted Drug Re\u2010Purposing for Human Liver Fibrosis",
@@ -62,7 +66,8 @@
     "tags": [
       "Journal",
       "Advanced Science"
-    ]
+    ],
+    "pdf": null
   },
   {
     "title": "Exploring Large Language Models for Specialist-Level Oncology Care",
@@ -75,7 +80,8 @@
     "tags": [
       "Journal",
       "NEJM AI"
-    ]
+    ],
+    "pdf": "https://arxiv.org/pdf/2411.03395"
   },
   {
     "title": "NeoCLIP: A Self-Supervised Foundation Model for the Interpretation of Neonatal Radiographs",
@@ -88,7 +94,8 @@
     "tags": [
       "Journal",
       "NPJ Digital Medicine"
-    ]
+    ],
+    "pdf": null
   },
   {
     "title": "Development and Validation of a Novel Deep Learning Model to Predict Pharmacologic Closure of Patent Ductus Arteriosus in Premature Infants",
@@ -101,7 +108,8 @@
     "tags": [
       "Journal",
       "JASE"
-    ]
+    ],
+    "pdf": null
   },
   {
     "title": "Towards Conversational Diagnostic Artificial Intelligence (AMIE)",
@@ -114,7 +122,8 @@
     "tags": [
       "Journal",
       "Nature"
-    ]
+    ],
+    "pdf": "https://arxiv.org/pdf/2401.05654"
   },
   {
     "title": "Towards Generalist Biomedical AI (Med-PaLM M)",
@@ -127,7 +136,8 @@
     "tags": [
       "Journal",
       "NEJM AI"
-    ]
+    ],
+    "pdf": "https://arxiv.org/pdf/2307.14334"
   },
   {
     "title": "TIER: Text-Image Entropy Regularization for Medical CLIP-Style Models",
@@ -154,7 +164,8 @@
     "tags": [
       "Journal",
       "British Journal of Anaesthesia"
-    ]
+    ],
+    "pdf": null
   },
   {
     "title": "Conformal Prediction with Large Language Models for Multi-Choice Question Answering",

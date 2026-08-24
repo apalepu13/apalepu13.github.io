@@ -9,6 +9,7 @@
   tags:
     - "Journal"
     - "Nature"
+  pdf: "https://arxiv.org/pdf/2503.06074"
 -
   title: "Advancing Conversational Diagnostic AI with Multimodal Reasoning"
   authors: "Ryutaro Tanno*, Khaled Saab*, Jan Freyberg*, Chunjong Park*, Tim Strother*, Yong Cheng, Wei-Hung Weng, David Barrett, David Stutz, Nenad Tomasev, Anil Palepu, Valentin Liévin, Yash Sharma, Abdullah Ahmed, Elahe Vedadi, Roma Ruparel, Kimberly Kanada, Cian Hughes, Yun Liu, Geoff Brown, Yang Gao, Sean Li, S. Sara Mahdavi, James Manyika, Katherine Chou, Yossi Matias, Avinatan Hassidim, Dale Webster, Pushmeet Kohli, Ali Eslami, Joelle Barral, Adam Rodman, Vivek Natarajan, Mike Schaekermann†, Tao Tu†, Alan Karthikesalingam†"
@@ -20,6 +21,7 @@
   tags:
     - "Journal"
     - "Nature Medicine"
+  pdf: "https://assets-eu.researchsquare.com/files/rs-6713863/v1_covered_dec7b720-f9e2-4363-bd62-f81a3954335d.pdf"
 -
   title: "A Large Language Model for Complex Cardiology Care"
   authors: "Jack W. O'Sullivan*, Anil Palepu*, Khaled Saab*, Wei-Hung Weng, Daniel K. Amponsah, Evaline Cheng, Yong Cheng, Emily Chu, Yaanik Desai, Aly Elezaby, Muhammad Fazal, Tasmeen Hussain, Sneha S. Jain, Daniel Seung Kim, Roy Lan, Jiwen Li, Wilson Tang, Natalie Tapaskar, Victoria Parikh, Ryan Sandoval, Gabriella Spencer-Bonilla, Bryan Wu, Kavita Kulkarni, Philip Mansfield, Dale Webster, Juraj Gottweis, Joelle Barral, Mike Schaekermann, Ryutaro Tanno, S. Sara Mahdavi, Vivek Natarajan, Alan Karthikesalingam, Euan Ashley†, Tao Tu†"
@@ -42,6 +44,7 @@
   tags:
     - "Journal"
     - "Advanced Science"
+  pdf: "https://www.biorxiv.org/content/10.1101/2023.11.12.566736v1.full.pdf"
 -
   title: "AI‐Assisted Drug Re‐Purposing for Human Liver Fibrosis"
   authors: "Yuan Guan, Lu Cui, Jakkapong Inchai, Zhuoqing Fang, Jacky Law, Alberto Alonzo Garcia Brito, Annalisa Pawlosky, Juraj Gottweis, Alexander Daryin, Artiom Myaskovsky, Lakshmi Ramakrishnan, Anil Palepu, Kavita Kulkarni, Wei‐Hung Weng, Zhuanfen Cheng, Vivek Natarajan, Alan Karthikesalingam, Keran Rong, Yunhan Xu, Tao Tu, Gary Peltz"
@@ -64,6 +67,7 @@
   tags:
     - "Journal"
     - "NEJM AI"
+  pdf: "https://arxiv.org/pdf/2411.03395"
 -
   title: "NeoCLIP: A Self-Supervised Foundation Model for the Interpretation of Neonatal Radiographs"
   authors: "Yixuan Huang*, Puneet Sharma*, Anil Palepu*, Nathaniel Greenbaum, Andrew Beam†, Kristyn Beam†"
@@ -97,6 +101,7 @@
   tags:
     - "Journal"
     - "Nature"
+  pdf: "https://arxiv.org/pdf/2401.05654"
 -
   title: "Towards Generalist Biomedical AI (Med-PaLM M)"
   authors: "Tao Tu*, Shekoofeh Azizi*, Danny Driess*, Mike Schaekermann*, Mohamed Amin, Pi-Chuan Chang, Andrew Carroll, Charles T. Lau, Ryutaro Tanno, Ira Ktena, Anil Palepu, Basil Mustafa, Aakanksha Chowdhery, Yun Liu, Simon Kornblith, David J. Fleet, Philip Mansfield, Sushant Prakash, Renee Wong, Sunny Virmani, Christopher Semturs, S. Sara Mahdavi, Bradley Green, Ewa Dominowska, Blaise Agüera y Arcas, Joëlle Barral, Dale R. Webster, Greg S. Corrado, Yossi Matias, Karan Singhal, Pete Florence, Alan Karthikesalingam†, Vivek Natarajan†"
@@ -108,6 +113,7 @@
   tags:
     - "Journal"
     - "NEJM AI"
+  pdf: "https://arxiv.org/pdf/2307.14334"
 -
   title: "TIER: Text-Image Entropy Regularization for Medical CLIP-Style Models"
   authors: "Anil Palepu, Andrew Beam"
