@@ -218,13 +218,3 @@
   pdf: "https://arxiv.org/pdf/2206.07155"
   abstract: "Preprint demonstrating that vision-language self-supervision significantly reduces model reliance on spurious correlations and visual shortcuts compared to supervised CNNs."
   tags: []
--
-  title: "Artificial Intelligence Based on Machine Learning in Pharmacovigilance: A Scoping Review"
-  authors: "Benjamin Kompa, Joe B. Hakim, Anil Palepu, Kathryn Grace Kompa, Michael Smith, Paul A. Bain, Stephen Woloszynek, Jeffery L. Painter, Andrew Bate, Andrew L. Beam"
-  year: "2022"
-  date: "March 2022"
-  venue: "medRxiv preprint"
-  link: "https://link.springer.com/article/10.1007/s40264-022-01176-1"
-  pdf: "/papers/kompa2022.pdf"
-  abstract: "Scoping review manuscript evaluating machine learning applications across adverse drug event detection, signal detection, and pharmacovigilance surveillance systems."
-  tags: []
