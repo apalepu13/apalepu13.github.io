@@ -6,25 +6,25 @@
         "title": "Senior Research Scientist",
         "institution": "Google",
         "period": "2025 - Present",
-        "details": "Leading research on medical foundation models, conversational clinical diagnostic AI (AMIE), and multi-agent systems for autonomous scientific discovery (AI Co-Scientist)."
+        "details": "Leading research on evaluating conversational clinical diagnostic AI (AMIE). Developing multi-agent systems for autonomous scientific discovery (Co-Scientist)."
       },
       {
         "title": "Student Researcher",
         "institution": "Google",
         "period": "2023 - 2025",
-        "details": "Co-led research developing and evaluating AMIE across clinical evaluations, medical foundation models (Med-PaLM, Gemini Medicine, MedGemma), and simulated clinical dialogue environments."
+        "details": "Developing and evaluating AMIE across multiple clinical evaluation studies and building simulated clinical dialogue environments."
       },
       {
-        "title": "Graduate Research Assistant",
+        "title": "PhD Candidate",
         "institution": "Harvard-MIT Health Sciences & Technology (HST)",
         "period": "2020 - 2025",
-        "details": "Doctoral research on self-supervised vision-language models for chest radiography, entropy-regularized CLIP architectures (TIER), shortcut mitigation, and conformal prediction."
+        "details": "Doctoral research on self-supervised vision-language models for medical imaging, including entropy-regularized CLIP architectures (TIER), shortcut mitigation, and conformal prediction frameworks."
       },
       {
-        "title": "Graduate & Undergraduate Researcher",
+        "title": "Undergraduate Researcher",
         "institution": "Johns Hopkins University",
         "period": "2016 - 2020",
-        "details": "Conducted research on neural signal processing for focal epilepsy seizure localization, continuous ICU vitals analytics for traumatic brain injury outcome prognosis, and pressure-sensing catheters for interventional embolization."
+        "details": "Conducted research on signal processing for focal epilepsy seizure localization, prognosis of traumatic brain injury, surgical instrument tracking in video, and development of precision catheters for interventional radiology."
       }
     ]
   },
@@ -55,7 +55,7 @@
     "section": "Clinical Training",
     "items": [
       {
-        "title": "Clinical Clinical Rotations",
+        "title": "Clinical Rotations",
         "institution": "Boston VA Healthcare System & Harvard Medical Teaching Hospitals",
         "period": "2023 - 2024",
         "details": "Completed clinical clinical rotations across Internal Medicine, Cardiology, Neurology, Radiology, and Intensive Care as part of Harvard-MIT HST curriculum."
