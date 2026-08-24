@@ -2,54 +2,91 @@
 layout: default
 ---
 
-<aside class="sidebar">
-  <header>
-    <div class="about">
-      <div class="cover-author-image">
-        <a href="{{site.baseurl}}/"><img src="{{site.baseurl}}/assets/img/{% if site.author-img %}{{site.author-img}}{% endif %}" alt="{{site.author}}"></a>
+<div class="site-wrapper">
+  <!-- Sticky / Responsive Profile Sidebar -->
+  <aside class="site-sidebar">
+    <div class="profile-card">
+      <div class="profile-avatar">
+        <img src="{{ "/assets/img/" | append: site.author-img | prepend: site.baseurl }}" alt="{{ site.author }}">
       </div>
-      <div class="author-name"><a href="{{site.baseurl}}/index.html">{{site.author}}</a></div>
-      <p>{{site.about-author}}</p>
-      <p><strong><a href="{{site.baseurl}}/cv.pdf">Curriculum Vitae</a></strong></p>
-      <p><strong><a href="{{site.baseurl}}/projects/index.html">Projects</a></strong></p>
-    </div>
-  </header> <!-- End Header -->
-  <footer>
-    <section class="contact">
-      <h3 class="contact-title">Contact me</h3>
-      <ul>
-        {% if site.twitter %}
-          <li><a href="https://twitter.com/{{ site.twitter }}" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-        {% else %}
-          <li><a href="https://twitter.com/artemsheludko_" target="_blank"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-        {% endif %}
+      <h1 class="profile-name">{{ site.author }}</h1>
+      <p class="profile-title">{{ site.about-author }}</p>
+      
+      <div class="profile-affiliations">
+        <div><strong>Harvard-MIT HST</strong> (PhD Candidate)</div>
+        <div><strong>Google DeepMind</strong> (Student Researcher)</div>
+        <div><strong>Beam Lab</strong> (Harvard HSPH)</div>
+        <div><strong>Johns Hopkins</strong> (B.S. & M.S.E.)</div>
+      </div>
+
+      <!-- Social & Academic Profile Links -->
+      <ul class="social-links">
         {% if site.googlescholar %}
-          <li><a href="https://scholar.google.com/citations?user={{ site.googlescholar }}" target="_blank"><i class="ai ai-google-scholar" aria-hidden="true"></i></a></li>
-        {% else %}
-          <li><a href="https://scholar.google.com/" target="_blank"><i class="ai ai-google-scholar" aria-hidden="true"></i></a></li>
-        {% endif %}
-        {% if site.github %}
-          <li class="github"><a href="http://github.com/{{site.github}}" target="_blank"><i class="fa fa-github"></i></a></li>
-        {% else %}
-          <li class="github"><a href="http://github.com/" target="_blank"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+        <li class="social-link-item">
+          <a href="https://scholar.google.com/citations?user={{ site.googlescholar }}" target="_blank" rel="noopener noreferrer" title="Google Scholar">
+            <i class="ai ai-google-scholar"></i>
+          </a>
+        </li>
         {% endif %}
         {% if site.linkedin %}
-          <li class="linkedin"><a href="https://in.linkedin.com/in/{{site.linkedin}}" target="_blank"><i class="fa fa-linkedin"></i></a></li>
-        {% else %}
-          <li class="linkedin"><a href="https://in.linkedin.com/" target="_blank"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+        <li class="social-link-item">
+          <a href="https://www.linkedin.com/in/{{ site.linkedin }}" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+        </li>
+        {% endif %}
+        {% if site.github %}
+        <li class="social-link-item">
+          <a href="https://github.com/{{ site.github }}" target="_blank" rel="noopener noreferrer" title="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </li>
+        {% endif %}
+        {% if site.twitter %}
+        <li class="social-link-item">
+          <a href="https://twitter.com/{{ site.twitter }}" target="_blank" rel="noopener noreferrer" title="X (Twitter)">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+        </li>
         {% endif %}
         {% if site.email %}
-          <li class="email"><a href="mailto:{{site.email}}"><i class="fa fa-envelope-o"></i></a></li>
-        {% else %}
-          <li class="email"><a href="mailto:example.david@blog.com"><i class="fa fa-envelope-o" aria-hidden="true"></i></a></li>
+        <li class="social-link-item">
+          <a href="mailto:{{ site.email }}" title="Email">
+            <i class="fa-solid fa-envelope"></i>
+          </a>
+        </li>
         {% endif %}
       </ul>
-    </section> <!-- End Section Contact -->
-    <div class="copyright">
-      <p>{{site.time | date: '%Y'}} &copy; {{site.author}}</p>
     </div>
-  </footer> <!-- End Footer -->
-</aside> <!-- End Sidebar -->
-<div class="content-box clearfix">
-  {{ content }}
+  </aside>
+
+  <!-- Main Content Area -->
+  <main class="site-main">
+    <!-- Responsive Navigation Tabs -->
+    <nav class="nav-tabs-wrapper" aria-label="Main Navigation">
+      <a href="{{ "/" | prepend: site.baseurl }}" class="nav-tab-item {% if page.active_tab == 'about' or page.url == '/' or page.url == '/index.html' %}active{% endif %}">
+        <i class="fa-regular fa-user" style="margin-right: 6px;"></i>About
+      </a>
+      <a href="{{ "/preprints/" | prepend: site.baseurl }}" class="nav-tab-item {% if page.active_tab == 'preprints' or page.url contains '/preprints/' %}active{% endif %}">
+        <i class="fa-solid fa-file-lines" style="margin-right: 6px;"></i>Preprints
+      </a>
+      <a href="{{ "/publications/" | prepend: site.baseurl }}" class="nav-tab-item {% if page.active_tab == 'publications' or page.url contains '/publications/' %}active{% endif %}">
+        <i class="fa-solid fa-book-bookmark" style="margin-right: 6px;"></i>Publications
+      </a>
+      <a href="{{ "/projects/" | prepend: site.baseurl }}" class="nav-tab-item {% if page.active_tab == 'projects' or page.url contains '/projects/' %}active{% endif %}">
+        <i class="fa-solid fa-laptop-code" style="margin-right: 6px;"></i>Projects
+      </a>
+      <a href="{{ "/cv/" | prepend: site.baseurl }}" class="nav-tab-item {% if page.active_tab == 'cv' or page.url contains '/cv/' %}active{% endif %}">
+        <i class="fa-solid fa-file-invoice" style="margin-right: 6px;"></i>CV
+      </a>
+    </nav>
+
+    <!-- Page Body -->
+    {{ content }}
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>&copy; {{ site.time | date: '%Y' }} {{ site.author }}. Built with Jekyll &amp; hosted on GitHub Pages.</p>
+    </footer>
+  </main>
 </div>

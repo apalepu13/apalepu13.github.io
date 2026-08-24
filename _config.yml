@@ -1,35 +1,39 @@
-title: Anil Palepu
-description: > # this means to ignore newlines until "baseurl:"
-  Personal research webiste for Anil Palepu
+title: "Anil Palepu"
+description: "Personal academic and research website of Anil Palepu, PhD Candidate at Harvard-MIT HST and Student Researcher at Google DeepMind."
 permalink: ':title/'
-baseurl: # the subpath of your site, e.g. /blog
-url: "https://apalepu13.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-site-twitter: "https://twitter.com/apalepu13" #if your site has a twitter account, enter it here
+baseurl: "" # empty for root domain
+url: "https://apalepu13.github.io"
 
 # Author Settings
-author: Anil Palepu # add your name
-author-img: Anil_Headshot.jpg # add your photo
-about-author: PhD Student in ML4H at Harvard-MIT Health Sciences & Technology # add description
-twitter: apalepu13 # add your Twitter handle
-github: apalepu13 # add your Github handle
-googlescholar: R4-4BhgAAAAJ&hl=en #Google Scholar
-linkedin: anilpalepu # add your Linkedin handle
-email: apalepu@mit.edu # add your Email address
+author: "Anil Palepu"
+author-img: "Anil_Headshot.jpg"
+affiliation: "Harvard-MIT HST & Google DeepMind"
+about-author: "PhD Candidate in Medical AI at Harvard-MIT Health Sciences & Technology | Student Researcher at Google DeepMind"
+bio: "I am a PhD student in the Harvard-MIT Health Sciences & Technology (HST) program advised by Dr. Andrew Beam, and a Student Researcher at Google DeepMind working on medical AI foundation models (AMIE, Med-PaLM, AI Co-Scientist)."
 
-# Disqus
-discus-identifier: # add your discus identifier
+# Social Links
+twitter: "apalepu13"
+github: "apalepu13"
+googlescholar: "R4-4BhgAAAAJ&hl=en"
+linkedin: "anilpalepu"
+email: "apalepu@mit.edu"
+
+# Navigation
+nav:
+  - title: "About"
+    url: "/"
+  - title: "Preprints"
+    url: "/preprints/"
+  - title: "Publications"
+    url: "/publications/"
+  - title: "Projects"
+    url: "/projects/"
+  - title: "CV"
+    url: "/cv/"
 
 # Tracker
-analytics: G-CS462P7CR8
+analytics: "G-CS462P7CR8"
 
 # Build Settings
 markdown: kramdown
-plugins_dir:
-  - jekyll-sitemap
-  - jekyll-paginate
-  - jemoji
-
-paginate: 8
-paginate_path: "/page/:num"
-
-exclude: ["node_modules", "gulpfile.js", "package.json", "yarn.lock"]
+exclude: ["node_modules", "gulpfile.js", "package.json", "yarn.lock", "scratch", ".system_generated"]

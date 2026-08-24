@@ -1,0 +1,167 @@
+[
+  {
+    "title": "Towards Expert-level Medical AI for Real-time Video Consultations",
+    "authors": "Google Health & DeepMind Research Team, including Anil Palepu",
+    "year": "2026",
+    "date": "August 2026",
+    "venue": "arXiv preprint arXiv:2608.09861",
+    "link": "https://arxiv.org/abs/2608.09861",
+    "pdf": "https://arxiv.org/pdf/2608.09861",
+    "abstract": "We develop and evaluate an expert-level multimodal AI system capable of conducting real-time interactive video clinical consultations, assessing diagnostic accuracy, communication empathy, and clinical safety in simulated telemedical encounters.",
+    "tags": [
+      "Multimodal AI",
+      "Conversational AI",
+      "Clinical Telemedicine"
+    ]
+  },
+  {
+    "title": "ResidencyRL: Reinforcement Learning in Simulated Clinical Environments",
+    "authors": "Anil Palepu, et al.",
+    "year": "2026",
+    "date": "August 2026",
+    "venue": "arXiv preprint arXiv:2608.07418",
+    "link": "https://arxiv.org/abs/2608.07418",
+    "pdf": "https://arxiv.org/pdf/2608.07418",
+    "abstract": "Introduces ResidencyRL, a reinforcement learning framework in interactive clinical simulation environments that trains LLM agents to perform diagnostic workups, dynamic history taking, and cost-effective test ordering.",
+    "tags": [
+      "Reinforcement Learning",
+      "LLM Agents",
+      "Clinical Reasoning"
+    ]
+  },
+  {
+    "title": "Towards Conversational Medical AI with Eyes, Ears and a Voice",
+    "authors": "Google Health Team, including Anil Palepu",
+    "year": "2026",
+    "date": "May 2026",
+    "venue": "arXiv preprint arXiv:2605.09272",
+    "link": "https://arxiv.org/abs/2605.09272",
+    "pdf": "https://arxiv.org/pdf/2605.09272",
+    "abstract": "Explores end-to-end multimodal audio-visual conversational medical AI, analyzing real-time acoustic prosody, conversational turn-taking, and visual inspection in patient-clinician interactions.",
+    "tags": [
+      "Multimodal Reasoning",
+      "Speech & Vision",
+      "Healthcare AI"
+    ]
+  },
+  {
+    "title": "A Prospective Clinical Feasibility Study of a Conversational Diagnostic AI in an Ambulatory Primary Care Clinic",
+    "authors": "Anil Palepu, et al.",
+    "year": "2026",
+    "date": "March 2026",
+    "venue": "arXiv preprint arXiv:2603.08448",
+    "link": "https://arxiv.org/abs/2603.08448",
+    "pdf": "https://arxiv.org/pdf/2603.08448",
+    "abstract": "Presents a prospective clinical feasibility trial evaluating patient and provider reception, diagnostic utility, and workflow integration of conversational diagnostic AI in a live outpatient primary care setting.",
+    "tags": [
+      "Clinical Trial",
+      "Primary Care",
+      "Conversational AI"
+    ]
+  },
+  {
+    "title": "MedGemma 1.5 Technical Report",
+    "authors": "Google Research & DeepMind, including Anil Palepu",
+    "year": "2026",
+    "date": "April 2026",
+    "venue": "arXiv Technical Report",
+    "link": "https://arxiv.org/abs/2604.03211",
+    "pdf": "https://arxiv.org/pdf/2604.03211",
+    "abstract": "Technical report on MedGemma 1.5, open lightweight foundation models specialized for medicine through extensive multi-stage medical domain tuning, clinical instruction tuning, and clinical preference alignment.",
+    "tags": [
+      "Open Foundation Models",
+      "Instruction Tuning",
+      "Medical LLMs"
+    ]
+  },
+  {
+    "title": "Complementary Human-AI Clinical Reasoning in Ophthalmology",
+    "authors": "Anil Palepu, et al.",
+    "year": "2025",
+    "date": "October 2025",
+    "venue": "arXiv preprint arXiv:2510.22414",
+    "link": "https://arxiv.org/abs/2510.22414",
+    "pdf": "https://arxiv.org/pdf/2510.22414",
+    "abstract": "Evaluates the complementary decision-making dynamics between ophthalmologists and multimodal LLMs across complex ocular pathology, identifying conditions where collaborative human-AI teams significantly surpass standalone experts.",
+    "tags": [
+      "Human-AI Teaming",
+      "Ophthalmology",
+      "Clinical Evaluation"
+    ]
+  },
+  {
+    "title": "Towards Physician-Centered Oversight of Conversational Diagnostic AI",
+    "authors": "Anil Palepu, et al.",
+    "year": "2025",
+    "date": "July 2025",
+    "venue": "arXiv preprint arXiv:2507.15743",
+    "link": "https://arxiv.org/abs/2507.15743",
+    "pdf": "https://arxiv.org/pdf/2507.15743",
+    "abstract": "Focuses on clinician-in-the-loop oversight interfaces and verification mechanisms for conversational AI, providing clinicians with interactive uncertainty metrics, rationale attribution, and real-time oversight controls.",
+    "tags": [
+      "Safety & Alignment",
+      "Clinician-in-the-loop",
+      "UI/UX for AI"
+    ]
+  },
+  {
+    "title": "Towards an AI Co-Scientist",
+    "authors": "Google DeepMind Co-Scientist Team, including Anil Palepu",
+    "year": "2025",
+    "date": "February 2025",
+    "venue": "arXiv preprint arXiv:2502.17419",
+    "link": "https://arxiv.org/abs/2502.17419",
+    "pdf": "https://arxiv.org/pdf/2502.17419",
+    "abstract": "Introduces a multi-agent system powered by Gemini 2.0 designed to assist biomedical researchers in scientific discovery through hypothesis generation, automated literature synthesis, simulation planning, and experimental protocol design.",
+    "tags": [
+      "AI Co-Scientist",
+      "Multi-Agent Systems",
+      "Scientific Discovery"
+    ]
+  },
+  {
+    "title": "Towards Democratization of Subspeciality Medical Expertise",
+    "authors": "Anil Palepu, et al.",
+    "year": "2024",
+    "date": "October 2024",
+    "venue": "arXiv preprint arXiv:2410.03741",
+    "link": "https://arxiv.org/abs/2410.03741",
+    "pdf": "https://arxiv.org/pdf/2410.03741",
+    "abstract": "Explores the democratization of rare and complex subspecialty medical knowledge using large language models, evaluating diagnostic accuracy and management reasoning for complex genetic cardiovascular diseases.",
+    "tags": [
+      "Subspecialty Medicine",
+      "Cardiovascular Genetics",
+      "LLM Reasoning"
+    ]
+  },
+  {
+    "title": "Capabilities of Gemini Models in Medicine",
+    "authors": "Google Research Team, including Anil Palepu",
+    "year": "2024",
+    "date": "April 2024",
+    "venue": "arXiv preprint arXiv:2404.18416",
+    "link": "https://arxiv.org/abs/2404.18416",
+    "pdf": "https://arxiv.org/pdf/2404.18416",
+    "abstract": "Evaluates Gemini models across a comprehensive battery of medical benchmarks, including clinical question answering, multimodal image understanding, medical video reasoning, and complex patient record interpretation.",
+    "tags": [
+      "Foundation Models",
+      "Multimodal Evaluation",
+      "Gemini"
+    ]
+  },
+  {
+    "title": "Towards Accurate Differential Diagnosis with Large Language Models",
+    "authors": "Anil Palepu*, Samuel Flament*, et al.",
+    "year": "2023",
+    "date": "November 2023",
+    "venue": "arXiv preprint arXiv:2312.00164",
+    "link": "https://arxiv.org/abs/2312.00164",
+    "pdf": "https://arxiv.org/pdf/2312.00164",
+    "abstract": "Demonstrates that LLMs optimized for clinical reasoning can achieve diagnostic accuracy comparable to expert clinicians in generating comprehensive differential diagnoses for complex clinicopathological cases.",
+    "tags": [
+      "Differential Diagnosis",
+      "Clinical AI",
+      "AMIE"
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "id": "amie",
+    "title": "AMIE: Conversational Diagnostic Medical AI & Multi-Agent Reasoning",
+    "category": "Medical LLMs & Clinical Agents",
+    "period": "2023 - Present",
+    "affiliation": "Google DeepMind / Harvard-MIT HST",
+    "summary": "Co-led research developing and evaluating AMIE (Articulate Medical Intelligence Explorer), an LLM-based conversational AI designed for diagnostic dialogue, clinical history taking, multimodal reasoning, and subspecialty decision support.",
+    "details": [
+      "Developed self-play dialogue simulations and clinical alignment mechanisms to train empathetic, medically grounded conversational agents.",
+      "Conducted extensive double-blind randomized clinical evaluations comparing AMIE against board-certified primary care physicians across thousands of clinical vignettes.",
+      "Extended capabilities to multimodal inputs (dermatology, radiology, ECGs) and real-time telemedical video consultation settings."
+    ],
+    "links": [
+      {
+        "text": "Nature Paper",
+        "url": "https://www.nature.com/articles/s41586-024-08000-0"
+      },
+      {
+        "text": "Nature Medicine",
+        "url": "https://www.nature.com/articles/s41591-026-04371-0"
+      },
+      {
+        "text": "Google Blog",
+        "url": "http://research.google/blog/amie-a-research-ai-system-for-diagnostic-medical-reasoning-and-conversations/"
+      }
+    ]
+  },
+  {
+    "id": "tier-clip",
+    "title": "Medical Vision-Language Models & Shortcut Regularization",
+    "category": "Vision-Language & Robustness",
+    "period": "2022 - 2024",
+    "affiliation": "Beam Lab, Harvard T.H. Chan School of Public Health",
+    "summary": "Pioneered entropy-based regularization techniques (TIER) and conformal prediction frameworks for self-supervised medical image-text models (CLIP) to improve fine-grained visual localization and eliminate spurious shortcut reliance.",
+    "details": [
+      "Introduced patch-token entropy penalty that prevents similarity collapse and encourages precise anatomical correspondence between chest radiographs and text radiology reports.",
+      "Demonstrated that text-image self-supervision dramatically diminishes vulnerability to synthetic watermark shortcuts compared to supervised convolutional networks.",
+      "Formulated conformal prediction methods to yield finite-sample coverage guarantees for zero-shot medical classification."
+    ],
+    "links": [
+      {
+        "text": "MLHC Paper",
+        "url": "https://proceedings.mlr.press/v219/palepu23a.html"
+      },
+      {
+        "text": "GitHub Code",
+        "url": "https://github.com/apalepu13/TIER_Regularized_CLIP"
+      }
+    ]
+  },
+  {
+    "id": "emboquant",
+    "title": "EmboQuant: Quantifying the Transarterial Embolization Endpoint",
+    "category": "Medical Devices & Interventional Radiology",
+    "period": "2020 - 2021",
+    "affiliation": "Johns Hopkins University",
+    "summary": "Designed a novel pressure-sensing multilumen catheter system to establish quantitative real-time endpoints for transarterial embolization procedures, preventing dangerous off-target non-target bead reflux.",
+    "details": [
+      "Constructed in-vitro microfluidic vasculature models with computer vision tracking to characterize downstream bead deposition and vessel pressure relationships.",
+      "Demonstrated that pre-embolization occlusion pressure accurately predicts the ideal physiological stopping point for bead infusion."
+    ],
+    "image": "/assets/img/emboquant_system.gif",
+    "image_caption": "EmboQuant pressure-sensing catheter system optimizing embolization level.",
+    "extra_image": "/assets/img/reflux_bad.gif",
+    "extra_caption": "Standard embolization without pressure monitoring can lead to harmful reflux.",
+    "links": [
+      {
+        "text": "ASME Paper",
+        "url": "https://asmedigitalcollection.asme.org/medicaldevices/article-abstract/15/2/021005/1090562"
+      }
+    ]
+  },
+  {
+    "id": "surgical-cv",
+    "title": "Real-Time Surgical Instrument Tracking in the Operating Room",
+    "category": "Computer Vision & Perioperative Informatics",
+    "period": "2019 - 2020",
+    "affiliation": "Johns Hopkins Hospital",
+    "summary": "Engineered a CNN-based perioperative video analysis pipeline to track surgical instruments during procedures, identifying unused tray instruments to reduce hospital sterilization overhead and prevent retained foreign objects.",
+    "details": [
+      "Integrated optical flow temporal smoothing and spatio-temporal logic post-processing, cutting manual annotation needs by over 90%.",
+      "Collaborated with surgical scrub nurses and hospital administrators to evaluate operational workflow savings ($1.2M+ projected per hospital)."
+    ],
+    "image": "/assets/img/monitor.gif",
+    "image_caption": "Real-time surgical instrument detection and tracking system.",
+    "links": []
+  },
+  {
+    "id": "epilepsy-eeg",
+    "title": "Epileptogenic Zone Localization & Intracranial EEG Analysis",
+    "category": "Neuroengineering & Signal Processing",
+    "period": "2018 - 2020",
+    "affiliation": "Johns Hopkins Neuromedical Control Systems Lab",
+    "summary": "Developed non-invasive scalp EEG source localization and automated intracranial EEG spike detectors to guide pre-surgical planning for patients with medically refractory focal epilepsy.",
+    "details": [
+      "Evaluated concordance between scalp EEG source inversion, structural MRI, and invasive intracranial depth recordings in predicting surgical seizure freedom.",
+      "Formulated simple, energy-efficient signal processing algorithms for real-time interictal spike detection on implantable neural devices."
+    ],
+    "links": [
+      {
+        "text": "IEEE EMBC 2019",
+        "url": "https://ieeexplore.ieee.org/abstract/document/8857241/"
+      },
+      {
+        "text": "IEEE EMBC 2018",
+        "url": "https://ieeexplore.ieee.org/abstract/document/8512244/"
+      }
+    ]
+  }
+]
