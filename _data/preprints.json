@@ -110,6 +110,17 @@
     "tags": []
   },
   {
+    "title": "AI mirrors experimental science to uncover a novel mechanism of gene transfer crucial to bacterial evolution",
+    "authors": "Jos\u00e9 R. Penad\u00e9s*, Juraj Gottweis*, Lingchen He, Jonasz B. Patkowski, Alexander Daryin, Wei-Hung Weng, Tao Tu, Anil Palepu, Artiom Myaskovsky, Annalisa Pawlosky, Vivek Natarajan, Alan Karthikesalingam, Tiago R. D. Costa",
+    "year": "2025",
+    "date": "February 2025",
+    "venue": "bioRxiv preprint 10.1101/2025.02.19.639094",
+    "link": "https://doi.org/10.1101/2025.02.19.639094",
+    "pdf": "https://www.biorxiv.org/content/10.1101/2025.02.19.639094v1.full.pdf",
+    "abstract": "Demonstrates the application of a multi-agent AI co-scientist system to generate and rank biological hypotheses, uncovering an elusive mechanism of inter-species gene transfer and phage tail hijacking by cf-PICIs, experimentally confirmed in vitro.",
+    "tags": []
+  },
+  {
     "title": "Exploring Large Language Models for Specialist-Level Oncology Care",
     "authors": "Anil Palepu*, Vikram Dhillon*, Polly Niravath, Wei-Hung Weng, Preethi Prasad, Khaled Saab, Ryutaro Tanno, Yong Cheng, Hanh Mai, Ethan Burns, Zainub Ajmal, Kavita Kulkarni, Philip Mansfield, Dale Webster, Joelle Barral, Juraj Gottweis, Mike Schaekermann, S. Sara Mahdavi, Vivek Natarajan, Alan Karthikesalingam, Tao Tu",
     "year": "2024",
@@ -118,6 +129,17 @@
     "link": "https://arxiv.org/abs/2411.03395",
     "pdf": "https://arxiv.org/pdf/2411.03395",
     "abstract": "Preprint evaluating LLMs against subspecialist breast oncologists on management recommendations, guideline adherence, and complex treatment sequencing in multidisciplinary oncology tumor boards.",
+    "tags": []
+  },
+  {
+    "title": "NeoCLIP: A Self-Supervised Foundation Model for the Interpretation of Neonatal Radiographs",
+    "authors": "Yixuan Huang*, Puneet Sharma*, Anil Palepu*, Nathaniel Greenbaum, Andrew Beam\u2020, Kristyn Beam\u2020",
+    "year": "2024",
+    "date": "December 2024",
+    "venue": "medRxiv preprint 10.1101/2024.12.03.24318359",
+    "link": "https://doi.org/10.1101/2024.12.03.24318359",
+    "pdf": "https://www.medrxiv.org/content/10.1101/2024.12.03.24318359v1.full.pdf",
+    "abstract": "Preprint presenting NeoCLIP, a contrastive vision-language foundation model tailored for neonatal intensive care unit (NICU) radiographs and clinical notes.",
     "tags": []
   },
   {

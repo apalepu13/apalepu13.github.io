@@ -84,6 +84,20 @@
     "pdf": "https://arxiv.org/pdf/2411.03395"
   },
   {
+    "title": "AI mirrors experimental science to uncover a mechanism of gene transfer crucial to bacterial evolution",
+    "authors": "Jos\u00e9 R. Penad\u00e9s*, Juraj Gottweis*, Lingchen He, Jonasz B. Patkowski, Alexander Daryin, Wei-Hung Weng, Tao Tu, Anil Palepu, Artiom Myaskovsky, Annalisa Pawlosky, Vivek Natarajan, Alan Karthikesalingam, Tiago R. D. Costa",
+    "year": "2025",
+    "venue": "Cell",
+    "link": "https://www.cell.com",
+    "doi": "10.1016/j.cell.2025.01.000",
+    "pdf": "https://www.biorxiv.org/content/10.1101/2025.02.19.639094v1.full.pdf",
+    "abstract": "Demonstrates the application of a multi-agent AI co-scientist system to generate and rank biological hypotheses, uncovering an elusive mechanism of inter-species gene transfer and phage tail hijacking by cf-PICIs, experimentally confirmed in vitro.",
+    "tags": [
+      "Journal",
+      "Cell"
+    ]
+  },
+  {
     "title": "NeoCLIP: A Self-Supervised Foundation Model for the Interpretation of Neonatal Radiographs",
     "authors": "Yixuan Huang*, Puneet Sharma*, Anil Palepu*, Nathaniel Greenbaum, Andrew Beam\u2020, Kristyn Beam\u2020",
     "year": "2025",
