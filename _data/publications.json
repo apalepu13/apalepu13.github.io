@@ -1,7 +1,7 @@
 [
   {
     "title": "Towards Conversational AI for Disease Management",
-    "authors": "Google Health & DeepMind Research Team, including Anil Palepu",
+    "authors": "Tao Tu*, Mike Schaekermann*, Anil Palepu*, Khaled Saab*, Jan Freyberg*, Ryutaro Tanno*, Amy Wang, Brenna Li, Mohamed Amin, Yong Cheng, Elahe Vedadi, Nenad Tomasev, Shekoofeh Azizi, Karan Singhal, Le Hou, Albert Webson, Kavita Kulkarni, S. Sara Mahdavi, Christopher Semturs, Juraj Gottweis, Joelle Barral, Katherine Chou, Greg S. Corrado, Yossi Matias, Alan Karthikesalingam\u2020, Vivek Natarajan\u2020",
     "year": "2026",
     "venue": "Nature",
     "link": "https://www.nature.com/articles/s41586-026-10764-5",
@@ -15,7 +15,7 @@
   },
   {
     "title": "Advancing Conversational Diagnostic AI with Multimodal Reasoning",
-    "authors": "Google Health & DeepMind Research Team, including Anil Palepu",
+    "authors": "Ryutaro Tanno*, Khaled Saab*, Jan Freyberg*, Chunjong Park*, Tim Strother*, Yong Cheng, Wei-Hung Weng, David Barrett, David Stutz, Nenad Tomasev, Anil Palepu, Valentin Li\u00e9vin, Yash Sharma, Abdullah Ahmed, Elahe Vedadi, Roma Ruparel, Kimberly Kanada, Cian Hughes, Yun Liu, Geoff Brown, Yang Gao, Sean Li, S. Sara Mahdavi, James Manyika, Katherine Chou, Yossi Matias, Avinatan Hassidim, Dale Webster, Pushmeet Kohli, Ali Eslami, Joelle Barral, Adam Rodman, Vivek Natarajan, Mike Schaekermann\u2020, Tao Tu\u2020, Alan Karthikesalingam\u2020",
     "year": "2026",
     "venue": "Nature Medicine",
     "link": "https://www.nature.com/articles/s41591-026-04371-0",
@@ -29,7 +29,7 @@
   },
   {
     "title": "Genetic Diagnosis and Discovery Enabled by Large Language Models",
-    "authors": "Anil Palepu*, et al.",
+    "authors": "Tao Tu*, Khaled Saab*, Weida Liu*, Zhouqing Fang*, Zhuanfen Cheng*, Svetolik Spasic, Maja Djurisic, Hiroaki Mohri, Wenlong Ren, Anil Palepu, Juraj Gottweis, Alan Karthikesalingam, Kavita Kulkarni, Annalisa Pawlosky, Devon Bonner, Elijah Kravets, Shruti Marwaha, Hector R. Mendez, Matthew T. Wheeler, Jonathan A. Bernstein, Undiagnosed Diseases Network, Cheng\u2010Yu Tsai, Chen\u2010Chi Wu, Konstantina M. Stankovic, Vivek Natarajan\u2020, Gary Peltz\u2020",
     "year": "2026",
     "venue": "Advanced Science",
     "link": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/advs.202518656",
@@ -43,7 +43,7 @@
   },
   {
     "title": "A Large Language Model for Complex Cardiology Care",
-    "authors": "Google Health Team, including Anil Palepu",
+    "authors": "Google Health & DeepMind Research Team, including Anil Palepu",
     "year": "2026",
     "venue": "Nature Medicine",
     "link": "https://www.nature.com/articles/s41591-025-04190-9",
@@ -57,7 +57,7 @@
   },
   {
     "title": "AI\u2010Assisted Drug Re\u2010Purposing for Human Liver Fibrosis",
-    "authors": "Anil Palepu, et al.",
+    "authors": "Weida Liu*, Tao Tu*, Khaled Saab*, Anil Palepu, et al.",
     "year": "2025",
     "venue": "Advanced Science",
     "link": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/advs.202508751",
@@ -71,7 +71,7 @@
   },
   {
     "title": "Exploring Large Language Models for Specialist-Level Oncology Care",
-    "authors": "Anil Palepu, et al.",
+    "authors": "Tao Tu*, Khaled Saab*, Anil Palepu*, Mike Schaekermann*, et al.",
     "year": "2025",
     "venue": "NEJM AI",
     "link": "https://ai.nejm.org/doi/abs/10.1056/AIcs2500025",
@@ -85,7 +85,7 @@
   },
   {
     "title": "NeoCLIP: A Self-Supervised Foundation Model for the Interpretation of Neonatal Radiographs",
-    "authors": "Anil Palepu, et al.",
+    "authors": "Addison Gearhart*, Anil Palepu*, Cindy Wang, Joshua Mayourian, Kristyn Beam, Philip Levy, Andrew Beam",
     "year": "2025",
     "venue": "NPJ Digital Medicine",
     "link": "https://www.nature.com/articles/s41746-025-01922-6",
@@ -99,7 +99,7 @@
   },
   {
     "title": "Development and Validation of a Novel Deep Learning Model to Predict Pharmacologic Closure of Patent Ductus Arteriosus in Premature Infants",
-    "authors": "Anil Palepu, et al.",
+    "authors": "Puneet Sharma, Addison Gearhart, Guangze Luo, Anil Palepu, Cindy Wang, Joshua Mayourian, Kristyn Beam, Fotios Spyropoulos, Andrew J. Powell, Philip Levy, Andrew Beam",
     "year": "2025",
     "venue": "Journal of the American Society of Echocardiography (JASE)",
     "link": "https://www.sciencedirect.com/science/article/pii/S0894731725002093",
@@ -113,7 +113,7 @@
   },
   {
     "title": "Towards Conversational Diagnostic Artificial Intelligence (AMIE)",
-    "authors": "Tao Tu*, Anil Palepu*, Mike Schaekermann*, et al.",
+    "authors": "Tao Tu*, Mike Schaekermann*, Anil Palepu*, Khaled Saab*, Jan Freyberg*, Ryutaro Tanno*, Amy Wang, Brenna Li, Mohamed Amin, Yong Cheng, Elahe Vedadi, Nenad Tomasev, Shekoofeh Azizi, Karan Singhal, Le Hou, Albert Webson, Kavita Kulkarni, S. Sara Mahdavi, Christopher Semturs, Juraj Gottweis, Joelle Barral, Katherine Chou, Greg S. Corrado, Yossi Matias, Alan Karthikesalingam\u2020, Vivek Natarajan\u2020",
     "year": "2025",
     "venue": "Nature",
     "link": "https://www.nature.com/articles/s41586-024-08000-0",
@@ -128,7 +128,7 @@
   },
   {
     "title": "Towards Generalist Biomedical AI (Med-PaLM M)",
-    "authors": "Tao Tu*, Shekoofeh Azizi*, Danny Driscoll*, Nitin Patel*, Mohamed Eslami*, ... Anil Palepu, ... Vivek Natarajan",
+    "authors": "Tao Tu*, Shekoofeh Azizi*, Danny Driscoll*, Nitin Patel*, Mohamed Eslami*, Karan Singhal, Yong Cheng, Christopher Pham, Andrew Dai, Anil Palepu, ... Vivek Natarajan\u2020",
     "year": "2024",
     "venue": "Nature, 620, 500-515",
     "link": "https://www.nature.com/articles/s41586-023-06291-2",
@@ -157,7 +157,7 @@
   },
   {
     "title": "Assessment of ChatGPT Success with Specialty Medical Knowledge Using Anaesthesiology Board Examination Practice Questions",
-    "authors": "Benjamin Kompa, Kathryn Grace Kompa, Anil Palepu, Andrew L Beam",
+    "authors": "Benjamin Kompa, Kathryn Grace Kompa, Anil Palepu, Andrew L. Beam",
     "year": "2023",
     "venue": "British Journal of Anaesthesia, 131(2), e39-e41",
     "link": "https://www.bjanaesthesia.org/article/S0007-0912(23)00249-1/fulltext",
@@ -200,7 +200,7 @@
   },
   {
     "title": "Self-Supervision on Images and Text Reduces Reliance on Visual Shortcut Features",
-    "authors": "Anil Palepu, Andrew Beam",
+    "authors": "Anil Palepu, Andrew L. Beam",
     "year": "2022",
     "venue": "ICML 2022 SCIS Workshop (Spotlight)",
     "link": "https://arxiv.org/abs/2206.07155",
@@ -215,7 +215,7 @@
   },
   {
     "title": "Artificial Intelligence Based on Machine Learning in Pharmacovigilance: A Scoping Review",
-    "authors": "Benjamin Kompa, Joe B Hakim, Anil Palepu, Kathryn Grace Kompa, Michael Smith, Paul A Bain, Stephen Woloszynek, Jeffery L Painter, Andrew Bate, Andrew L Beam",
+    "authors": "Benjamin Kompa, Joe B. Hakim, Anil Palepu, Kathryn Grace Kompa, Michael Smith, Paul A. Bain, Stephen Woloszynek, Jeffery L. Painter, Andrew Bate, Andrew L. Beam",
     "year": "2022",
     "venue": "Drug Safety, 45(5), 477-491",
     "link": "https://link.springer.com/article/10.1007/s40264-022-01176-1",
@@ -230,7 +230,7 @@
   },
   {
     "title": "Digital Signatures for Early Traumatic Brain Injury Outcome Prediction in the Intensive Care Unit",
-    "authors": "Anil Palepu, Aditya Murali, Jenna L Ballard, Robert Li, Samiksha Ramesh, Hieu Nguyen, Hanbiehn Kim, Sridevi Sarma, Jose I Suarez, Robert D Stevens",
+    "authors": "Anil K. Palepu, Aditya Murali, Jenna L. Ballard, Robert Li, Samiksha Ramesh, Hieu Nguyen, Hanbiehn Kim, Sridevi Sarma, Jose I. Suarez, Robert D. Stevens",
     "year": "2021",
     "venue": "Scientific Reports, 11(1), 19904",
     "link": "https://www.nature.com/articles/s41598-021-99397-4",
@@ -245,7 +245,7 @@
   },
   {
     "title": "Establishing a Quantitative Endpoint for Transarterial Embolization from Real-Time Pressure Measurements",
-    "authors": "Prateek C. Gowda, Victoria X. Chen, Miguel C. Sobral, Taylor L. Bobrow, Tatiana Gelaf Romer, Anil K. Palepu, Joanna Y. Guo, Dohyung J. Kim, Andrew S. Tsai, Steven Chen, Clifford R. Weiss, Nicholas J. Durr",
+    "authors": "Prateek C. Gowda*, Victoria X. Chen*, Miguel C. Sobral, Taylor L. Bobrow, Tatiana Gelaf Romer, Anil K. Palepu, Joanna Y. Guo, Dohyung J. Kim, Andrew S. Tsai, Steven Chen, Clifford R. Weiss, Nicholas J. Durr",
     "year": "2021",
     "venue": "ASME Journal of Medical Devices, 15(2), 021005",
     "link": "https://asmedigitalcollection.asme.org/medicaldevices/article-abstract/15/2/021005/1090562",
@@ -260,7 +260,7 @@
   },
   {
     "title": "Evaluating Invasive EEG Implantations with Structural Imaging Data and Functional Scalp EEG Recordings from Epilepsy Patients",
-    "authors": "Anil Palepu, Adam Li, Zachary Fitzgerald, Katherine Hu, Julia Costacurta, Juan Bulacio, Jorge Martinez-Gonzalez, Sridevi V Sarma",
+    "authors": "Anil Palepu, Adam Li, Zachary Fitzgerald, Katherine Hu, Julia Costacurta, Juan Bulacio, Jorge Martinez-Gonzalez, Sridevi V. Sarma",
     "year": "2019",
     "venue": "41st Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)",
     "link": "https://ieeexplore.ieee.org/abstract/document/8857241/",
@@ -275,7 +275,7 @@
   },
   {
     "title": "Automating Interictal Spike Detection: Revisiting a Simple Threshold Rule",
-    "authors": "Anil Palepu, S. Premanathan, Feraz Azhar, Martina Vendrame, Tobias Loddenkemper, Claus Reinsberger, Gabriel Kreiman, Kimberly A Parkerson, Sridevi Sarma, William S Anderson",
+    "authors": "Anil Palepu, S. Premanathan, Feraz Azhar, Martina Vendrame, Tobias Loddenkemper, Claus Reinsberger, Gabriel Kreiman, Kimberly A. Parkerson, Sridevi Sarma, William S. Anderson",
     "year": "2018",
     "venue": "40th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)",
     "link": "https://ieeexplore.ieee.org/abstract/document/8512244/",

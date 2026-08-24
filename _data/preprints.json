@@ -1,7 +1,7 @@
 [
   {
     "title": "Towards Expert-level Medical AI for Real-time Video Consultations",
-    "authors": "Google Health & DeepMind Research Team, including Anil Palepu",
+    "authors": "Mahvish Nagda*, Jihyeon Lee*, Matthew Thompson, Chunjong Park, Tim Strother, Valentin Li\u00e9vin, Roma Ruparel, Akshay Goel, Teya Bergamaschi, Suhana Bedi, Meet Shah, Pavel Dubov, Liviu Panait, Toshiyuki Fukuzawa, Sam Schmidgall, Craig Schiff, Joseph Xu, Aliya Rysbek, Yana Lunts, Jan Freyberg, Rebecca Hemengway, Sunny Virmani, David Racz, Carey Radebaugh, Jo\u00eblle Barral, Kavi Goel, Dale R. Webster, Katherine Chou, Avinatan Hassidim, Yossi Matias, James Manyika, Gregory Wayne, Tao Tu, Yun Liu, Ethan Goh, Christina Chen, Ryutaro Tanno, Po-Hsuan Cameron Chen, Mike Schaekermann, Anil Palepu",
     "year": "2026",
     "date": "August 2026",
     "venue": "arXiv preprint arXiv:2608.09861",
@@ -16,7 +16,7 @@
   },
   {
     "title": "ResidencyRL: Reinforcement Learning in Simulated Clinical Environments",
-    "authors": "Anil Palepu, et al.",
+    "authors": "Valentin Li\u00e9vin*, Samuel Schmidgall*, Tim Strother, Alex Bijamov, Akshay Goel, Anil Palepu, Chunjong Park, Vahid Balazadeh, Min Woo Sun, Marius Guerard, Justin Chen, Dave Steiner, Vikram Dhillon, Ibrahim Azar, Akhil Mehta, Nicholas Spetsieris, Shilpan Shah, Maen Abdelrahim, Amit Dahiya, Yun Liu, Katherine Chou, Yossi Matias, Avinatan Hassidim, Dale R. Webster, Quoc V. Le, Raia Hadsell, Jo\u00eblle Barral, Carey Radebaugh, Aleksandra Faust, Shekoofeh Azizi, Mike Schaekermann, Po-Hsuan Cameron Chen, Tao Tu, David Racz\u2020, Lin Yang\u2020",
     "year": "2026",
     "date": "August 2026",
     "venue": "arXiv preprint arXiv:2608.07418",
@@ -31,7 +31,7 @@
   },
   {
     "title": "Towards Conversational Medical AI with Eyes, Ears and a Voice",
-    "authors": "Google Health Team, including Anil Palepu",
+    "authors": "Meet Shah*, Jason Gusdorf*, Anil Palepu*, Chunjong Park*, Jack W. O'Sullivan, Vishnu Ravi, Tim Strother, Pavel Dubov, Aliya Rysbek, Toshiyuki Fukuzawa, Yana Lunts, Jan Freyberg, Michael B. Chang, Aniruddh Raghu, David Stutz, Devora Berlowitz, Eliseo Papa, Taylan Cemgil, J.D. Velasquez, Jack Chen, Arthur Chen, Doug Fritz, Charlie Taylor, Katya Tregubova, Jing Rong Lim, Richard Green, Sara Mahdavi, Mahvish Nagda, Jihyeon Lee, Craig Schiff, Liviu Panait, Sukhdeep Singh, Valentin Li\u00e9vin, David G.T. Barrett, Hannah Gladman, Anna Cupani, Francesca Pietra, Uchechi Okereke, Katherine Tong, Clemens Meyer, Erwan Rolland, Mili Sanwalka, Michael D. Howell, Shixiang Shane Gu, Bibo Xu, Euan A. Ashley, S.M. Eslami, Gregory Wayne, Pushmeet Kohli, Vivek Natarajan, Adam Rodman, Alan Karthikesalingam\u2020, Ryutaro Tanno\u2020",
     "year": "2026",
     "date": "May 2026",
     "venue": "arXiv preprint arXiv:2605.09272",
@@ -46,7 +46,7 @@
   },
   {
     "title": "A Prospective Clinical Feasibility Study of a Conversational Diagnostic AI in an Ambulatory Primary Care Clinic",
-    "authors": "Anil Palepu, et al.",
+    "authors": "Anil Palepu*, Mike Schaekermann*, Tao Tu*, et al.",
     "year": "2026",
     "date": "March 2026",
     "venue": "arXiv preprint arXiv:2603.08448",
@@ -76,7 +76,7 @@
   },
   {
     "title": "Complementary Human-AI Clinical Reasoning in Ophthalmology",
-    "authors": "Anil Palepu, et al.",
+    "authors": "Mertcan Sevgi*, Fares Antaki*, Abdullah Zafar Khan*, Ariel Yuhan Ong, David Adrian Merle, Kuang Hu, Shafi Balal, Sophie-Christin Kornelia Ernst, Josef Huemer, Gabriel T. Kaufmann, Hagar Khalid, Faye Levina, Celeste Limoli, Ana Paula Ribeiro Reis, Samir Touma, Anil Palepu, Khaled Saab, Ryutaro Tanno, Valentin Li\u00e9vin, Tao Tu, Yong Cheng, Mike Schaekermann, S. Sara Mahdavi, Elahe Vedadi, David Stutz, Vivek Natarajan, Alan Karthikesalingam, Pearse A. Keane\u2020, Wei-Hung Weng\u2020",
     "year": "2025",
     "date": "October 2025",
     "venue": "arXiv preprint arXiv:2510.22414",
@@ -91,7 +91,7 @@
   },
   {
     "title": "Towards Physician-Centered Oversight of Conversational Diagnostic AI",
-    "authors": "Anil Palepu, et al.",
+    "authors": "Anil Palepu*, Mike Schaekermann*, Tao Tu*, Alan Karthikesalingam, Vivek Natarajan, et al.",
     "year": "2025",
     "date": "July 2025",
     "venue": "arXiv preprint arXiv:2507.15743",
@@ -106,7 +106,7 @@
   },
   {
     "title": "Towards an AI Co-Scientist",
-    "authors": "Google DeepMind Co-Scientist Team, including Anil Palepu",
+    "authors": "Google DeepMind Co-Scientist Team (including Anil Palepu)",
     "year": "2025",
     "date": "February 2025",
     "venue": "arXiv preprint arXiv:2502.17419",
@@ -121,7 +121,7 @@
   },
   {
     "title": "Towards Democratization of Subspeciality Medical Expertise",
-    "authors": "Anil Palepu, et al.",
+    "authors": "Anil Palepu*, Khaled Saab*, Tao Tu*, Mike Schaekermann, et al.",
     "year": "2024",
     "date": "October 2024",
     "venue": "arXiv preprint arXiv:2410.03741",
@@ -136,7 +136,7 @@
   },
   {
     "title": "Capabilities of Gemini Models in Medicine",
-    "authors": "Google Research Team, including Anil Palepu",
+    "authors": "Google Research & DeepMind Team, including Anil Palepu",
     "year": "2024",
     "date": "April 2024",
     "venue": "arXiv preprint arXiv:2404.18416",
@@ -151,7 +151,7 @@
   },
   {
     "title": "Towards Accurate Differential Diagnosis with Large Language Models",
-    "authors": "Anil Palepu*, Samuel Flament*, et al.",
+    "authors": "Anil Palepu*, Samuel Flament*, Tao Tu*, Mike Schaekermann*, et al.",
     "year": "2023",
     "date": "November 2023",
     "venue": "arXiv preprint arXiv:2312.00164",
