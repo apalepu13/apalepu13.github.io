@@ -6,7 +6,7 @@
   venue: "arXiv preprint arXiv:2608.09861"
   link: "https://arxiv.org/abs/2608.09861"
   pdf: "https://arxiv.org/pdf/2608.09861"
-  abstract: "We develop and evaluate an expert-level multimodal AI system capable of conducting real-time interactive video clinical consultations, assessing diagnostic accuracy, communication empathy, and clinical safety in simulated telemedical encounters."
+  abstract: "We develop and evaluate an expert-level multimodal AI system capable of conducting real-time interactive video clinical consultations, assessing diagnostic accuracy, communication empathy, and clinical safety in simulated encounters."
   tags: []
 -
   title: "ResidencyRL: Reinforcement Learning in Simulated Clinical Environments"
@@ -29,16 +29,6 @@
   abstract: "Explores end-to-end multimodal audio-visual conversational medical AI, analyzing real-time acoustic prosody, conversational turn-taking, and visual inspection in patient-clinician interactions."
   tags: []
 -
-  title: "A Prospective Clinical Feasibility Study of a Conversational Diagnostic AI in an Ambulatory Primary Care Clinic"
-  authors: "Peter Brodeur*, Jacob M. Koshy*, Anil Palepu*, Khaled Saab, Ava Homiar, Roma Ruparel, Charles Wu, Ryutaro Tanno, Joseph Xu, Amy Wang, David Stutz, Wei-Hung Weng, Hannah M. Ferrera, David Barrett, Lindsey Crowley, Jihyeon Lee, Spencer E. Rittner, Ellery Wulczyn, Selena K. Zhang, Elahe Vedadi, Christine G. Kohn, Kavita Kulkarni, Vinay Kadiyala, Sara Mahdavi, Wendy Du, Jessica M. Williams, David Feinbloom, Renee Wong, Tao Tu, Petar Sirkovic, Alessio Orlandi, Christopher Semturs, Yun Liu, Juraj Gottweis, Dale R. Webster, Joëlle Barral, Katherine Chou, Pushmeet Kohli, Avinatan Hassidim, Yossi Matias, James Manyika, Rob Fields, Jonathan X. Li, Marc L. Cohen†, Vivek Natarajan†, Mike Schaekermann†, Alan Karthikesalingam†, Adam Rodman†"
-  year: "2026"
-  date: "March 2026"
-  venue: "arXiv preprint arXiv:2603.08448"
-  link: "https://arxiv.org/abs/2603.08448"
-  pdf: "https://arxiv.org/pdf/2603.08448"
-  abstract: "Presents a prospective clinical feasibility trial evaluating patient and provider reception, diagnostic utility, and workflow integration of conversational diagnostic AI in a live outpatient primary care setting."
-  tags: []
--
   title: "MedGemma 1.5 Technical Report"
   authors: "Andrew Sellergren*, Chufan Gao*, Fereshteh Mahvar, Timo Kohlberger, Fayaz Jamil, Madeleine Traverse, Alberto Tono, Bashir Sadjad, Lin Yang, Charles Lau, Liron Yatziv, Tiffany Chen, Bram Sterling, Kenneth Philbrick, Richa Tiwari, Yun Liu, Madhuram Jajoo, Chandrashekar Sankarapu, Swapnil Vispute, Harshad Purandare, Abhishek Bijay Mishra, Sam Schmidgall, Tao Tu, Anil Palepu, Chunjong Park, Tim Strother, Rahul Thapa, Yong Cheng, Preeti Singh, Kat Black, Yossi Matias, Katherine Chou, Avinatan Hassidim, Kavi Goel, Joelle Barral, Tris Warkentin, Shravya Shetty, Dale Webster, Sunny Virmani, David F. Steiner, Can Kirmizibayrak, Daniel Golden"
   year: "2026"
@@ -47,6 +37,16 @@
   link: "https://arxiv.org/abs/2604.05081"
   pdf: "https://arxiv.org/pdf/2604.05081"
   abstract: "Technical report on MedGemma 1.5, open lightweight foundation models specialized for medicine through extensive multi-stage medical domain tuning, clinical instruction tuning, and clinical preference alignment."
+  tags: []
+-
+  title: "A Prospective Clinical Feasibility Study of a Conversational Diagnostic AI in an Ambulatory Primary Care Clinic"
+  authors: "Peter Brodeur*, Jacob M. Koshy*, Anil Palepu*, Khaled Saab, Ava Homiar, Roma Ruparel, Charles Wu, Ryutaro Tanno, Joseph Xu, Amy Wang, David Stutz, Wei-Hung Weng, Hannah M. Ferrera, David Barrett, Lindsey Crowley, Jihyeon Lee, Spencer E. Rittner, Ellery Wulczyn, Selena K. Zhang, Elahe Vedadi, Christine G. Kohn, Kavita Kulkarni, Vinay Kadiyala, Sara Mahdavi, Wendy Du, Jessica M. Williams, David Feinbloom, Renee Wong, Tao Tu, Petar Sirkovic, Alessio Orlandi, Christopher Semturs, Yun Liu, Juraj Gottweis, Dale R. Webster, Joëlle Barral, Katherine Chou, Pushmeet Kohli, Avinatan Hassidim, Yossi Matias, James Manyika, Rob Fields, Jonathan X. Li, Marc L. Cohen†, Vivek Natarajan†, Mike Schaekermann†, Alan Karthikesalingam†, Adam Rodman†"
+  year: "2026"
+  date: "March 2026"
+  venue: "arXiv preprint arXiv:2603.08448"
+  link: "https://arxiv.org/abs/2603.08448"
+  pdf: "https://arxiv.org/pdf/2603.08448"
+  abstract: "Presents a prospective clinical feasibility trial evaluating patient and provider reception, diagnostic utility, and workflow integration of conversational diagnostic AI in a live outpatient primary care setting."
   tags: []
 -
   title: "Complementary Human-AI Clinical Reasoning in Ophthalmology"
@@ -69,6 +69,26 @@
   abstract: "Focuses on clinician-in-the-loop oversight interfaces and verification mechanisms for conversational AI, providing clinicians with interactive uncertainty metrics, rationale attribution, and real-time oversight controls."
   tags: []
 -
+  title: "Advancing Conversational Diagnostic AI with Multimodal Reasoning"
+  authors: "Ryutaro Tanno*, Khaled Saab*, Jan Freyberg*, Chunjong Park*, Tim Strother*, Yong Cheng, Wei-Hung Weng, David Barrett, David Stutz, Nenad Tomasev, Anil Palepu, Valentin Liévin, Yash Sharma, Abdullah Ahmed, Elahe Vedadi, Roma Ruparel, Kimberly Kanada, Cian Hughes, Yun Liu, Geoff Brown, Yang Gao, Sean Li, S. Sara Mahdavi, James Manyika, Katherine Chou, Yossi Matias, Avinatan Hassidim, Dale Webster, Pushmeet Kohli, Ali Eslami, Joelle Barral, Adam Rodman, Vivek Natarajan, Mike Schaekermann†, Tao Tu†, Alan Karthikesalingam†"
+  year: "2025"
+  date: "May 2025"
+  venue: "Research Square preprint rs-6713863"
+  link: "https://doi.org/10.21203/rs.3.rs-6713863/v1"
+  pdf: "https://assets-eu.researchsquare.com/files/rs-6713863/v1_covered_dec7b720-f9e2-4363-bd62-f81a3954335d.pdf"
+  abstract: "Preprint extending conversational diagnostic AI to interpret multimodal medical artifacts—including dermatology photos, chest radiographs, and ECGs—within diagnostic dialogues with simulated patients and clinicians."
+  tags: []
+-
+  title: "Towards Conversational AI for Disease Management"
+  authors: "Tao Tu*, Mike Schaekermann*, Anil Palepu*, Khaled Saab*, Jan Freyberg*, Ryutaro Tanno*, Amy Wang, Brenna Li, Mohamed Amin, Yong Cheng, Elahe Vedadi, Nenad Tomasev, Shekoofeh Azizi, Karan Singhal, Le Hou, Albert Webson, Kavita Kulkarni, S. Sara Mahdavi, Christopher Semturs, Juraj Gottweis, Joelle Barral, Katherine Chou, Greg S. Corrado, Yossi Matias, Alan Karthikesalingam†, Vivek Natarajan†"
+  year: "2025"
+  date: "March 2025"
+  venue: "arXiv preprint arXiv:2503.06074"
+  link: "https://arxiv.org/abs/2503.06074"
+  pdf: "https://arxiv.org/pdf/2503.06074"
+  abstract: "Preprint introducing conversational AI systems designed for longitudinal disease management, evaluating communication, clinical guidance, and safety across multi-turn chronic care scenarios."
+  tags: []
+-
   title: "Towards an AI Co-Scientist"
   authors: "Juraj Gottweis*, Wei-Hung Weng*, Alexander Daryin*, Tao Tu*, Anil Palepu*, Petar Sirkovic, Artiom Myaskovsky, Felix Weissenberger, Keran Rong, Ryutaro Tanno, Khaled Saab, Dan Popovici, Jacob Blum, Fan Zhang, Katherine Chou, Avinatan Hassidim, Burak Gokturk, Amin Vahdat, Pushmeet Kohli, Yossi Matias, Andrew Carroll, Kavita Kulkarni, Nenad Tomašev, Yuan Guan, Vikram Dhillon, Eeshit Dhaval Vaishnav, Byron Lee, Tiago R. D. Costa, José R. Penadés, Gary Peltz, Yunhan Xu, Annalisa Pawlosky, Alan Karthikesalingam†, Vivek Natarajan†"
   year: "2025"
@@ -79,14 +99,24 @@
   abstract: "Introduces a multi-agent system powered by Gemini 2.0 designed to assist biomedical researchers in scientific discovery through hypothesis generation, automated literature synthesis, simulation planning, and experimental protocol design."
   tags: []
 -
+  title: "Exploring Large Language Models for Specialist-Level Oncology Care"
+  authors: "Anil Palepu*, Vikram Dhillon*, Polly Niravath*, Wei-Hung Weng, Preethi Prasad, Khaled Saab, Ryutaro Tanno, Yong Cheng, Hanh Mai, Ethan Burns, Zainub Ajmal, Kavita Kulkarni, Philip Mansfield, Dale Webster, Joelle Barral, Juraj Gottweis, Mike Schaekermann, Sara S. Mahdavi, Vivek Natarajan, Alan Karthikesalingam, Tao Tu"
+  year: "2024"
+  date: "November 2024"
+  venue: "arXiv preprint arXiv:2411.03395"
+  link: "https://arxiv.org/abs/2411.03395"
+  pdf: "https://arxiv.org/pdf/2411.03395"
+  abstract: "Preprint evaluating LLMs against subspecialist breast oncologists on management recommendations, guideline adherence, and complex treatment sequencing in multidisciplinary oncology tumor boards."
+  tags: []
+-
   title: "Towards Democratization of Subspeciality Medical Expertise"
-  authors: "Jack W. O'Sullivan*, Anil Palepu*, Khaled Saab*, Wei-Hung Weng, Yong Cheng, Emily Chu, Yaanik Desai, Aly Elezaby, Daniel Seung Kim, Roy Lan, Wilson Tang, Natalie Tapaskar, Victoria Parikh, Sneha S. Jain, Kavita Kulkarni, Philip Mansfield, Dale Webster, Juraj Gottweis, Joelle Barral, Mike Schaekermann, Ryutaro Tanno, S. Sara Mahdavi, Vivek Natarajan, Alan Karthikesalingam, Euan Ashley†, Tao Tu†"
+  authors: "Jack W. O'Sullivan*, Anil Palepu*, Khaled Saab*, Wei-Hung Weng, Daniel K. Amponsah, Evaline Cheng, Yong Cheng, Emily Chu, Yaanik Desai, Aly Elezaby, Muhammad Fazal, Tasmeen Hussain, Sneha S. Jain, Daniel Seung Kim, Roy Lan, Jiwen Li, Wilson Tang, Natalie Tapaskar, Victoria Parikh, Ryan Sandoval, Gabriella Spencer-Bonilla, Bryan Wu, Kavita Kulkarni, Philip Mansfield, Dale Webster, Juraj Gottweis, Joelle Barral, Mike Schaekermann, Ryutaro Tanno, S. Sara Mahdavi, Vivek Natarajan, Alan Karthikesalingam, Euan Ashley†, Tao Tu†"
   year: "2024"
   date: "October 2024"
   venue: "arXiv preprint arXiv:2410.03741"
   link: "https://arxiv.org/abs/2410.03741"
   pdf: "https://arxiv.org/pdf/2410.03741"
-  abstract: "Explores the democratization of rare and complex subspecialty medical knowledge using large language models, evaluating diagnostic accuracy and management reasoning for complex genetic cardiovascular diseases."
+  abstract: "Preprint exploring the democratization of rare and complex subspecialty medical knowledge using large language models, evaluating diagnostic accuracy and management reasoning for complex genetic cardiovascular diseases."
   tags: []
 -
   title: "Capabilities of Gemini Models in Medicine"
@@ -99,6 +129,16 @@
   abstract: "Evaluates Gemini models across a comprehensive battery of medical benchmarks, including clinical question answering, multimodal image understanding, medical video reasoning, and complex patient record interpretation."
   tags: []
 -
+  title: "Towards Conversational Diagnostic Artificial Intelligence (AMIE)"
+  authors: "Tao Tu*, Mike Schaekermann*, Anil Palepu*, Khaled Saab*, Jan Freyberg*, Ryutaro Tanno*, Amy Wang, Brenna Li, Mohamed Amin, Yong Cheng, Elahe Vedadi, Nenad Tomasev, Shekoofeh Azizi, Karan Singhal, Le Hou, Albert Webson, Kavita Kulkarni, S. Sara Mahdavi, Christopher Semturs, Juraj Gottweis, Joelle Barral, Katherine Chou, Greg S. Corrado, Yossi Matias, Alan Karthikesalingam†, Vivek Natarajan†"
+  year: "2024"
+  date: "January 2024"
+  venue: "arXiv preprint arXiv:2401.05654"
+  link: "https://arxiv.org/abs/2401.05654"
+  pdf: "https://arxiv.org/pdf/2401.05654"
+  abstract: "Preprint introducing AMIE (Articulate Medical Intelligence Explorer), a research AI system for diagnostic medical reasoning and conversations, showing competitive diagnostic accuracy and empathetic dialogue compared to primary care physicians."
+  tags: []
+-
   title: "Towards Accurate Differential Diagnosis with Large Language Models"
   authors: "Daniel McDuff*, Mike Schaekermann*, Tao Tu*, Anil Palepu*, Amy Wang, Jake Garrison, Karan Singhal, Yash Sharma, Shekoofeh Azizi, Kavita Kulkarni, Le Hou, Yong Cheng, Yun Liu, S. Sara Mahdavi, Sushant Prakash, Anupam Pathak, Christopher Semturs, Shwetak Patel, Dale R. Webster, Ewa Dominowska, Juraj Gottweis, Joelle Barral, Katherine Chou, Greg S. Corrado, Yossi Matias, Jake Sunshine, Alan Karthikesalingam†, Vivek Natarajan†"
   year: "2023"
@@ -107,4 +147,64 @@
   link: "https://arxiv.org/abs/2312.00164"
   pdf: "https://arxiv.org/pdf/2312.00164"
   abstract: "Demonstrates that LLMs optimized for clinical reasoning can achieve diagnostic accuracy comparable to expert clinicians in generating comprehensive differential diagnoses for complex clinicopathological cases."
+  tags: []
+-
+  title: "Genetic Discovery Enabled by a Large Language Model"
+  authors: "Tao Tu*, Khaled Saab*, Weida Liu*, Zhouqing Fang*, Zhuanfen Cheng*, Svetolik Spasic, Maja Djurisic, Hiroaki Mohri, Wenlong Ren, Anil Palepu, Juraj Gottweis, Alan Karthikesalingam, Kavita Kulkarni, Annalisa Pawlosky, Devon Bonner, Elijah Kravets, Shruti Marwaha, Hector R. Mendez, Matthew T. Wheeler, Jonathan A. Bernstein, Undiagnosed Diseases Network, Cheng‐Yu Tsai, Chen‐Chi Wu, Konstantina M. Stankovic, Vivek Natarajan†, Gary Peltz†"
+  year: "2023"
+  date: "November 2023"
+  venue: "bioRxiv preprint 10.1101/2023.11.12.566736"
+  link: "https://doi.org/10.1101/2023.11.12.566736"
+  pdf: "https://www.biorxiv.org/content/10.1101/2023.11.12.566736v1.full.pdf"
+  abstract: "Preprint demonstrating the efficacy of large language models in solving complex genetic diagnostic dilemmas and accelerating gene-disease discovery by synthesizing clinical phenotypes with genomics literature."
+  tags: []
+-
+  title: "Towards Generalist Biomedical AI (Med-PaLM M)"
+  authors: "Tao Tu*, Shekoofeh Azizi*, Danny Driess*, Mike Schaekermann*, Mohamed Amin, Pi-Chuan Chang, Andrew Carroll, Charles T. Lau, Ryutaro Tanno, Ira Ktena, Anil Palepu, Basil Mustafa, Aakanksha Chowdhery, Yun Liu, Simon Kornblith, David J. Fleet, Philip Mansfield, Sushant Prakash, Renee Wong, Sunny Virmani, Christopher Semturs, S. Sara Mahdavi, Bradley Green, Ewa Dominowska, Blaise Agüera y Arcas, Joëlle Barral, Dale R. Webster, Greg S. Corrado, Yossi Matias, Karan Singhal, Pete Florence, Alan Karthikesalingam†, Vivek Natarajan†"
+  year: "2023"
+  date: "July 2023"
+  venue: "arXiv preprint arXiv:2307.14334"
+  link: "https://arxiv.org/abs/2307.14334"
+  pdf: "https://arxiv.org/pdf/2307.14334"
+  abstract: "Preprint presenting Med-PaLM M, the first demonstration of a single generalist biomedical AI model that can flexibly interpret multimodal biomedical data including clinical language, imaging, and genomics."
+  tags: []
+-
+  title: "Conformal Prediction with Large Language Models for Multi-Choice Question Answering"
+  authors: "Bhawesh Kumar, Charles Lu, Gauri Gupta, Anil Palepu, David Bellamy, Ramesh Raskar, Andrew Beam"
+  year: "2023"
+  date: "May 2023"
+  venue: "arXiv preprint arXiv:2305.18404"
+  link: "https://arxiv.org/abs/2305.18404"
+  pdf: "https://arxiv.org/pdf/2305.18404"
+  abstract: "Preprint exploring split conformal prediction to generate finite-sample statistically valid prediction sets with LLMs on multiple-choice medical question answering."
+  tags: []
+-
+  title: "Towards Reliable Zero-Shot Classification in Self-Supervised Models with Conformal Prediction"
+  authors: "Bhawesh Kumar, Anil Palepu, Rudraksh Tuwani, Andrew Beam"
+  year: "2022"
+  date: "October 2022"
+  venue: "arXiv preprint arXiv:2210.15805"
+  link: "https://arxiv.org/abs/2210.15805"
+  pdf: "https://arxiv.org/pdf/2210.15805"
+  abstract: "Preprint developing a conformal prediction procedure for CLIP models, introducing non-conformity scores to assess whether a given test prompt may be reliably used for zero-shot diagnosis."
+  tags: []
+-
+  title: "Self-Supervision on Images and Text Reduces Reliance on Visual Shortcut Features"
+  authors: "Anil Palepu, Andrew L. Beam"
+  year: "2022"
+  date: "June 2022"
+  venue: "arXiv preprint arXiv:2206.07155"
+  link: "https://arxiv.org/abs/2206.07155"
+  pdf: "https://arxiv.org/pdf/2206.07155"
+  abstract: "Preprint demonstrating that vision-language self-supervision significantly reduces model reliance on spurious correlations and visual shortcuts compared to supervised CNNs."
+  tags: []
+-
+  title: "Artificial Intelligence Based on Machine Learning in Pharmacovigilance: A Scoping Review"
+  authors: "Benjamin Kompa, Joe B. Hakim, Anil Palepu, Kathryn Grace Kompa, Michael Smith, Paul A. Bain, Stephen Woloszynek, Jeffery L. Painter, Andrew Bate, Andrew L. Beam"
+  year: "2022"
+  date: "March 2022"
+  venue: "medRxiv preprint"
+  link: "https://link.springer.com/article/10.1007/s40264-022-01176-1"
+  pdf: "/papers/kompa2022.pdf"
+  abstract: "Scoping review manuscript evaluating machine learning applications across adverse drug event detection, signal detection, and pharmacovigilance surveillance systems."
   tags: []
