@@ -38,10 +38,10 @@ active_tab: publications
       {% if paper.tags %}
       <div class="paper-badges">
         {% for tag in paper.tags %}
-          {% if tag contains 'Nature' or tag contains 'NEJM' or tag contains 'Science' %}
-            <span class="badge nature-badge">{{ tag }}</span>
+          {% if tag == 'Journal' or tag == 'Conference' %}
+            <span class="badge type-badge">{{ tag }}</span>
           {% else %}
-            <span class="badge">{{ tag }}</span>
+            <span class="badge venue-badge">{{ tag }}</span>
           {% endif %}
         {% endfor %}
       </div>
