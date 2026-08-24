@@ -23,7 +23,7 @@ active_tab: projects
 
     <p class="project-summary">{{ project.summary }}</p>
 
-    {% if project.details %}
+    {% if project.details and project.details.size > 0 %}
     <ul class="project-details-list">
       {% for detail in project.details %}
       <li>{{ detail }}</li>
@@ -49,7 +49,36 @@ active_tab: projects
     </div>
     {% endif %}
 
-    {% if project.links and project.links.size > 0 %}
+    {% if project.publications and project.publications.size > 0 %}
+    <div style="margin-top: 18px; margin-bottom: 8px; font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted);">
+      <i class="fa-solid fa-file-lines" style="color: var(--primary-accent); margin-right: 6px;"></i>Publications
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 10px;">
+      {% for pub in project.publications %}
+      <div style="background: var(--bg-hover); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 14px 16px;">
+        <div style="font-size: 0.95rem; font-weight: 600; color: var(--primary); margin-bottom: 4px;">
+          <a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none;">{{ pub.title }}</a>
+        </div>
+        <div style="font-size: 0.82rem; font-style: italic; color: var(--text-muted); margin-bottom: 6px;">{{ pub.venue }}</div>
+        {% if pub.description %}
+        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 10px; line-height: 1.45;">{{ pub.description }}</p>
+        {% endif %}
+        <div class="paper-actions">
+          {% if pub.url %}
+          <a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer" class="btn-action btn-primary-action">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i> Article
+          </a>
+          {% endif %}
+          {% if pub.pdf %}
+          <a href="{{ pub.pdf | prepend: site.baseurl }}" target="_blank" rel="noopener noreferrer" class="btn-action">
+            <i class="fa-regular fa-file-pdf"></i> PDF
+          </a>
+          {% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% elsif project.links and project.links.size > 0 %}
     <div style="margin-top: 18px; margin-bottom: 8px; font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted);">
       <i class="fa-solid fa-file-lines" style="color: var(--primary-accent); margin-right: 6px;"></i>Publications &amp; Preprints
     </div>

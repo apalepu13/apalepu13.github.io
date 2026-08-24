@@ -113,16 +113,29 @@
   id: "epilepsy-eeg"
   title: "Epileptogenic Zone Localization & Intracranial EEG Analysis"
   category: "Neuroengineering & Signal Processing"
-  period: "2018 - 2020"
+  period: "2016 - 2020"
   affiliation: "Johns Hopkins Neuromedical Control Systems Lab"
   summary: "Developed non-invasive scalp EEG source localization and automated intracranial EEG spike detectors to guide pre-surgical planning for patients with medically refractory focal epilepsy."
   details:
-    - "Evaluated concordance between scalp EEG source inversion, structural MRI, and invasive intracranial depth recordings in predicting surgical seizure freedom."
-    - "Formulated simple, energy-efficient signal processing algorithms for real-time interictal spike detection on implantable neural devices."
+    - "Evaluated concordance between scalp EEG source inversion, structural MRI, and invasive intracranial depth recordings in predicting surgical resection success."
+    - "Formulated simple signal processing algorithms for interictal spike detection on EcoG."
   links:
     -
-      text: "IEEE EMBC 2019"
+      text: "IEEE EMBC 2019 Paper"
       url: "https://ieeexplore.ieee.org/abstract/document/8857241/"
     -
-      text: "IEEE EMBC 2018"
+      text: "IEEE EMBC 2018 Paper"
       url: "https://ieeexplore.ieee.org/abstract/document/8512244/"
+  publications:
+    -
+      title: "Evaluating Invasive EEG Implantations with Structural Imaging Data and Functional Scalp EEG Recordings from Epilepsy Patients"
+      venue: "41st Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC 2019)"
+      description: "Demonstrates concordance between pre-surgical non-invasive scalp EEG source localization and surgical resection outcomes in medically refractory focal epilepsy."
+      url: "https://ieeexplore.ieee.org/abstract/document/8857241/"
+      pdf: "/papers/palepu2019.pdf"
+    -
+      title: "Automating Interictal Spike Detection: Revisiting a Simple Threshold Rule"
+      venue: "40th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC 2018)"
+      description: "Evaluates robust, energy-efficient signal processing algorithms for intracranial EEG interictal spike detection, providing baseline performance benchmarks for neuro-monitoring implants."
+      url: "https://ieeexplore.ieee.org/abstract/document/8512244/"
+      pdf: "/papers/palepu2018.pdf"
