@@ -179,16 +179,6 @@
   abstract: "Preprint demonstrating the efficacy of large language models in solving complex genetic diagnostic dilemmas and accelerating gene-disease discovery by synthesizing clinical phenotypes with genomics literature."
   tags: []
 -
-  title: "Towards Generalist Biomedical AI (Med-PaLM M)"
-  authors: "Tao Tu*, Shekoofeh Azizi*, Danny Driess, Mike Schaekermann, Mohamed Amin, Pi-Chuan Chang, Andrew Carroll, Chuck Lau, Ryutaro Tanno, Ira Ktena, Basil Mustafa, Aakanksha Chowdhery, Yun Liu, Simon Kornblith, David Fleet, Philip Mansfield, Sushant Prakash, Renee Wong, Sunny Virmani, Christopher Semturs, S. Sara Mahdavi, Bradley Green, Ewa Dominowska, Blaise Aguera y Arcas, Joelle Barral, Dale Webster, Greg S. Corrado, Yossi Matias, Karan Singhal, Pete Florence, Alan Karthikesalingam†, Vivek Natarajan†"
-  year: "2023"
-  date: "July 2023"
-  venue: "arXiv preprint arXiv:2307.14334"
-  link: "https://arxiv.org/abs/2307.14334"
-  pdf: "https://arxiv.org/pdf/2307.14334"
-  abstract: "Preprint presenting Med-PaLM M, the first demonstration of a single generalist biomedical AI model that can flexibly interpret multimodal biomedical data including clinical language, imaging, and genomics."
-  tags: []
--
   title: "Conformal Prediction with Large Language Models for Multi-Choice Question Answering"
   authors: "Bhawesh Kumar*, Charles Lu*, Gauri Gupta, Anil Palepu, David Bellamy, Ramesh Raskar, Andrew Beam"
   year: "2023"
