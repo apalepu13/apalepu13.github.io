@@ -24,7 +24,7 @@
   title: "Medical Vision-Language Models & Shortcut Regularization"
   category: "Vision-Language & Robustness"
   period: "2022 - 2024"
-  affiliation: "Beam Lab, Harvard T.H. Chan School of Public Health"
+  affiliation: "Harvard-MIT Health Sciences & Technology (HST)"
   summary: "Pioneered entropy-based regularization techniques (TIER) and conformal prediction frameworks for self-supervised medical image-text models (CLIP) to improve fine-grained visual localization and eliminate spurious shortcut reliance."
   details:
     - "Introduced patch-token entropy penalty that prevents similarity collapse and encourages precise anatomical correspondence between chest radiographs and text radiology reports."

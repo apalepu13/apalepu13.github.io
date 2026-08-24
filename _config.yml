@@ -1,5 +1,5 @@
 title: "Anil Palepu"
-description: "Personal academic and research website of Anil Palepu, PhD Candidate at Harvard-MIT HST and Student Researcher at Google DeepMind."
+description: "Personal website of Anil Palepu, Senior Research Scientist at Google."
 permalink: ':title/'
 baseurl: "" # empty for root domain
 url: "https://apalepu13.github.io"
@@ -7,16 +7,15 @@ url: "https://apalepu13.github.io"
 # Author Settings
 author: "Anil Palepu"
 author-img: "Anil_Headshot.jpg"
-affiliation: "Harvard-MIT HST & Google DeepMind"
-about-author: "PhD Candidate in Medical AI at Harvard-MIT Health Sciences & Technology | Student Researcher at Google DeepMind"
-bio: "I am a PhD student in the Harvard-MIT Health Sciences & Technology (HST) program advised by Dr. Andrew Beam, and a Student Researcher at Google DeepMind working on medical AI foundation models (AMIE, Med-PaLM, AI Co-Scientist)."
+affiliation: "Google"
+about-author: "Senior Research Scientist at Google"
+bio: "I am a Senior Research Scientist at Google working on medical AI foundation models and clinical reasoning. Previously, I completed my Ph.D. at Harvard-MIT Health Sciences & Technology (HST)."
 
-# Social Links
+# Social Links (Email removed per user preference)
 twitter: "apalepu13"
 github: "apalepu13"
 googlescholar: "R4-4BhgAAAAJ&hl=en"
 linkedin: "anilpalepu"
-email: "apalepu@mit.edu"
 
 # Navigation
 nav:

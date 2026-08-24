@@ -1,39 +1,44 @@
 -
+  section: "Appointments & Professional Experience"
+  items:
+    -
+      title: "Senior Research Scientist"
+      institution: "Google"
+      period: "2025 - Present"
+      details: "Leading research on medical foundation models, conversational clinical diagnostic AI (AMIE), and multi-agent systems for autonomous scientific discovery (AI Co-Scientist)."
+    -
+      title: "Student Researcher"
+      institution: "Google"
+      period: "2023 - 2025"
+      details: "Co-led research developing and evaluating AMIE across clinical evaluations, medical foundation models (Med-PaLM, Gemini Medicine, MedGemma), and simulated clinical dialogue environments."
+    -
+      title: "Graduate Research Assistant"
+      institution: "Harvard-MIT Health Sciences & Technology (HST)"
+      period: "2020 - 2025"
+      details: "Doctoral research on self-supervised vision-language models for chest radiography, entropy-regularized CLIP architectures (TIER), shortcut mitigation, and conformal prediction."
+    -
+      title: "Graduate & Undergraduate Researcher"
+      institution: "Johns Hopkins University"
+      period: "2016 - 2020"
+      details: "Conducted research on neural signal processing for focal epilepsy seizure localization, continuous ICU vitals analytics for traumatic brain injury outcome prognosis, and pressure-sensing catheters for interventional embolization."
+-
   section: "Education"
   items:
     -
-      title: "Ph.D. in Medical Engineering and Medical Physics (HST)"
+      title: "Ph.D. in Medical Engineering and Medical Physics (MEMP)"
       institution: "Harvard University & Massachusetts Institute of Technology (MIT)"
-      period: "2020 - Present"
-      details: "Harvard-MIT Health Sciences and Technology (HST). Advisor: Dr. Andrew Beam (Beam Lab). Research focus on Medical AI, Foundation Models, and Clinical Reasoning."
+      period: "2020 - 2025"
+      details: "Harvard-MIT Health Sciences and Technology (HST). Doctoral Dissertation on Medical Foundation Models, Conversational Clinical Reasoning, and Vision-Language Learning."
     -
       title: "M.S.E. in Biomedical Engineering"
       institution: "Johns Hopkins University"
       period: "2019 - 2020"
-      details: "Concentration in Neuroengineering and Computational Healthcare."
+      details: "Concentration in Neuroengineering, Computational Healthcare, and Medical Devices."
     -
       title: "B.S. in Biomedical Engineering & Applied Mathematics"
       institution: "Johns Hopkins University"
-      period: "2015 - 2019"
+      period: "2016 - 2020"
       details: "Graduated with Departmental and University Honors."
--
-  section: "Research & Professional Experience"
-  items:
-    -
-      title: "PhD Student Researcher"
-      institution: "Google Research & Google DeepMind"
-      period: "2023 - Present"
-      details: "Co-leading research on AMIE (Articulate Medical Intelligence Explorer), medical foundation models (Med-PaLM, Gemini Medicine, MedGemma), multi-agent scientific reasoning (AI Co-Scientist), and clinical evaluations."
-    -
-      title: "Graduate Research Assistant"
-      institution: "Beam Lab, Harvard T.H. Chan School of Public Health"
-      period: "2020 - Present"
-      details: "Developing self-supervised vision-language models for medical imaging, entropy regularizations, and uncertainty quantification with conformal prediction."
-    -
-      title: "Graduate Researcher"
-      institution: "Neuromedical Control Systems Lab, Johns Hopkins University"
-      period: "2017 - 2020"
-      details: "Advised by Dr. Sridevi Sarma. Conducted research on epilepsy seizure localization, traumatic brain injury outcome prognosis in the ICU, and neural signal processing."
 -
   section: "Clinical Training"
   items:
@@ -41,4 +46,4 @@
       title: "Clinical Clerkship Rotations"
       institution: "Boston VA Healthcare System & Harvard Medical Teaching Hospitals"
       period: "2023 - 2024"
-      details: "Completed clinical rotations across internal medicine, cardiology, neurology, radiology, and intensive care as part of Harvard-MIT HST training."
+      details: "Completed clinical clerkships across Internal Medicine, Cardiology, Neurology, Radiology, and Intensive Care as part of Harvard-MIT HST curriculum."
