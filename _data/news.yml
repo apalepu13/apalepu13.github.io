@@ -1,35 +1,15 @@
 -
-  date: "August 2026"
-  title: "New preprints on Video Consultations and ResidencyRL"
-  content: "Released two major new preprints exploring real-time interactive video medical consultations with multimodal AI and reinforcement learning in clinical simulations (<a href='https://arxiv.org/abs/2608.09861'>arXiv:2608.09861</a>, <a href='https://arxiv.org/abs/2608.07418'>arXiv:2608.07418</a>)."
--
-  date: "June 2026"
-  title: "Nature publication on Conversational AI for Disease Management"
-  content: "Our paper on evaluating conversational AI systems for longitudinal disease management was published in <em>Nature</em>!"
--
-  date: "May 2026"
-  title: "Nature Medicine publication on Multimodal Conversational AI"
-  content: "Our work extending AMIE to reason over multimodal medical artifacts (radiographs, dermoscopy, ECGs) was published in <em>Nature Medicine</em>."
--
   date: "2025"
   title: "Senior Research Scientist at Google & Ph.D. Completion"
-  content: "Started role as Senior Research Scientist at Google following completion of my Ph.D. in Medical Engineering and Medical Physics at Harvard-MIT Health Sciences & Technology (HST)."
--
-  date: "February 2025"
-  title: "Towards an AI Co-Scientist announced"
-  content: "Co-authored the paper introducing Google DeepMind's AI Co-Scientist system built on Gemini for automated scientific hypothesis generation and biomedical discovery (<a href='https://arxiv.org/abs/2502.17419'>arXiv:2502.17419</a>)."
+  content: "Started role as Senior Research Scientist at Google following the completion of my Ph.D. in Medical Engineering and Medical Physics at Harvard-MIT Health Sciences & Technology (HST)."
 -
   date: "May 2024"
-  title: "Completed Clinical Rotations"
-  content: "Completed clinical clerkship rotations across various subspecialties at Boston VA Hospitals as part of the Harvard-MIT HST MD/PhD curriculum."
--
-  date: "February 2024"
-  title: "NEJM AI publication on Med-PaLM M"
-  content: "Our collaborative work on Med-PaLM M, the first generalist biomedical multimodal AI model, was published in <em>NEJM AI</em>."
+  title: "Completed Clinical Clerkships"
+  content: "Completed clinical clerkship rotations across Boston VA Healthcare System and Harvard Medical teaching hospitals as part of the Harvard-MIT HST curriculum."
 -
   date: "July 2023"
   title: "Joined Google Research as Student Researcher"
-  content: "Began student researcher position with Google Research & DeepMind, co-leading research on AMIE (Articulate Medical Intelligence Explorer) and medical foundation models."
+  content: "Joined Google Research as a Student Researcher, co-founding and contributing to research on AMIE (Articulate Medical Intelligence Explorer) and frontier medical foundation models."
 -
   date: "March 2023"
   title: "Passed PhD Oral Qualifying Exam"
@@ -37,4 +17,8 @@
 -
   date: "September 2022"
   title: "Launched Personal Website"
-  content: "Set up personal research portfolio and publications repository."
+  content: "Created personal research portfolio and online homepage."
+-
+  date: "May 2020"
+  title: "Graduated from Johns Hopkins University"
+  content: "Completed M.S.E. and B.S. degrees in Biomedical Engineering and Applied Mathematics with departmental and university honors."
