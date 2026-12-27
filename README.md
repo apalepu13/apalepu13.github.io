@@ -27,7 +27,7 @@ Anil's research focuses on developing and evaluating clinical artificial intelli
 | :--- | :--- | :--- |
 | **About** | [`/`](https://apalepu13.github.io/) | Biography, research overview, and chronological career milestones. |
 | **Preprints** | [`/preprints/`](https://apalepu13.github.io/preprints/) | Full chronological archive of preprints and manuscripts under review. |
-| **Publications** | [`/publications/`](https://apalepu13.github.io/publications/) | Peer-reviewed journal and conference articles (*Nature*, *Nature Medicine*, *Cell*, *NEJM AI*, *NPJ Digital Medicine*, *MLHC*, etc.). |
+| **Publications** | [`/publications/`](https://apalepu13.github.io/publications/) | Peer-reviewed journal and conference articles (*Nature*, *The Lancet*, *Nature Medicine*, *Cell*, *NEJM AI*, *NPJ Digital Medicine*, *MLHC*, *ML4H*, etc.). |
 | **Projects** | [`/projects/`](https://apalepu13.github.io/projects/) | Research initiatives, clinical evaluation studies, Google Research blogs, and biomedical device engineering. |
 | **Experience** | [`/experience/`](https://apalepu13.github.io/experience/) | Professional appointments (Google, HST, JHU), education (Harvard-MIT HST, Johns Hopkins), and clinical rotations. |
 
