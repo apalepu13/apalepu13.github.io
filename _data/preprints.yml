@@ -1,4 +1,40 @@
 -
+  title: "Capabilities of Gemini 4 in Medicine"
+  authors: "Samuel Schmidgall, Valentin Liévin, Lin Yang, Ningren Han, Anil Palepu, Wei-Hung Weng, Debanshu Das, Feng Li, Jun Cheng, Mike Schaekermann, Jihyeon Lee, Po-Hsuan Cameron Chen, Yongshuo Zong, Ellery Wulczyn, Ines Mezerreg, Theo Guidroz, Théo Moutakanni, Ulysse Marteau-Ferey, Charlotte Caucheteux, Antonin Dauvin, Maxime Kayser, Min Woo Sun, Alex Bijamov, Alex Castro-Ros, Flavien Prost, James Atwood, Tim Strother, Alvin Rajkomar, Andrew Marshall, Thi Avrahami, Kate Olszewska, Iñaki Iturrate, Dillon Obika, Yun Liu, Cheng-Chun Lee, Beltrán Labrador, Abbi Ward, Anca Stefanoiu, Lu Yang, Divy Thakkar, Pablo Duque, Patrick Siegler, Supriya Vijay, Jonathan Krause, Jeremy Lai, Bhawesh Kumar, Qinghan Xue, Jimmy Hu, Jonas Kemp, Pavlos Kollias, Christopher Semturs, Peggy Bui, Jay Hartford, Justin Chen, Nichole Young-Lin, Dave Steiner, Julian Acosta, Nnamdi Ezeanochie, Lily Sooklal, Nina Gonzalez, Hannah Lawrence, Xin Liu, Daniel McDuff, Samuel Jacob Margolis, Shriya G. Reddy, Bruna Gomes, Euan A. Ashley, Daniel McKinnon, Lynn Feng, Felix Richter, Jake A. Kleinmahon, Arya S. Rao, Yasha Ektefaie, Kenneth B. Hsu, Pardis C. Sabeti, Dhyey Mavani, Chaitanya Asawa, Abhinav Lal, Akhilesh Gandhi, Shashank ND, Jayanth S. Pratap, Jeffrey K. Jopling, Seth S. Martin, Aleksandra Faust, David Racz, Jacqueline Shreibati, Heather Cole-Lewis, Megan Jones Bell, Dale R. Webster, Katherine Chou, Saurabh Tiwary, Raia Hadsell, Joëlle Barral, Srini Narayanan, Avinatan Hassidim, Yossi Matias, Benoit Schillings, Heng-Tze Cheng, David Thacker, Shwetak Patel, Michael Howell, James Manyika, Pushmeet Kohli, Vivek Natarajan, Meet Shah†, Tao Tu†"
+  year: "2026"
+  date: "December 2026"
+  venue: "arXiv preprint arXiv:2612.38225"
+  link: "https://arxiv.org/abs/2612.38225"
+  pdf: "https://arxiv.org/pdf/2612.38225"
+  tags: []
+-
+  title: "Scalable Evaluation of Medical AI using Evidence-based Practice Recommendations"
+  authors: "Teya Bergamaschi, Bijal Rajput, Akshay Goel, Matthew Thompson, Jacqueline Shreibati, Dave Steiner, Ashley Carrick, Mahvish Nagda, Dale R. Webster, Avinatan Hassidim, Katherine Chou, Yossi Matias, Po-Hsuan Cameron Chen, Christina Chen, Mike Schaekermann†, Yun Liu†, Anil Palepu†"
+  year: "2026"
+  date: "November 2026"
+  venue: "arXiv preprint arXiv:2611.27007"
+  link: "https://arxiv.org/abs/2611.27007"
+  pdf: "https://arxiv.org/pdf/2611.27007"
+  tags: []
+-
+  title: "Training Language Models in Simulation for Psychiatric Intake"
+  authors: "Samuel Schmidgall, Tim Strother, Alex Bijamov, Min Woo Sun, Anil Palepu, Akshay Goel, Ulysse Marteau-Ferey, Théo Moutakanni, Yubin Kim, Joseph Breda, Christina Chen, Justin Chen, Paul Jhun, Andrew Marshall, Sarah Montgomery-Taylor, Eun Kyoung Hong, Shashank Ravi, Kameron C. Black, David J. H. Wu, Austin Schoeffler, John Lyon Havlik, Elizabeth C. Stade, Jared Moore, Johannes C. Eichstaedt, Logan Pierce, Jeff Jopling, Johannes Thrul, Thomas H. McCoy, Neguine Rezaii, Mark S. Chen, Ellen E. Fitzsimmons-Craft, Shirley Wang, Desmond C. Ong, Katharina Schultebraucks, Torrey Creed, Bhavna Daryani, Aleksandra Faust, S. Sara Mahdavi, Caroline Figueroa, Eric Lin, Kate H. Bentley, Ernest Lim, Zhihan Jiang, Xuhai \"Orson\" Xu, Daniel McDuff, John Torous, Yun Liu, Po-Hsuan Cameron Chen, Mike Schaekermann, Joelle Barral, Alvin Rajkomar, Tao Tu, Lin Yang, Isaac Galatzer-Levy, David Racz, Valentin Liévin"
+  year: "2026"
+  date: "October 2026"
+  venue: "arXiv preprint arXiv:2610.40476"
+  link: "https://arxiv.org/abs/2610.40476"
+  pdf: "https://arxiv.org/pdf/2610.40476"
+  tags: []
+-
+  title: "Accelerating Scientific Research with Gemini in the Real-World"
+  authors: "Samuel Schmidgall, Xiaokai Zhu, Marian Shaw, Lin Yang, Valentin Liévin, Jingyun Yang, Yuchen Zhuang, Tim Strother, Alex Bijamov, Min Woo Sun, Anil Palepu, Justin Chen, David Steiner, Jacqueline Shreibati, Wei-Hung Weng, Yilin Zhao, Xingjian Hu, Nicholas Zahn, Sadhya Garg, Julia Kirby, Yuxiang Gan, Jiaoli Li, Divy Thakkar, Shekoofeh Azizi, David Racz, Juraj Gottweis, Vivek Natarajan, Chenglin Wu, Tal Danino, Keran Rong, Haozhe Wang, Benoit Schillings, Yong Cheng, Quoc V. Le, Tao Tu"
+  year: "2026"
+  date: "August 2026"
+  venue: "arXiv preprint arXiv:2608.26701"
+  link: "https://arxiv.org/abs/2608.26701"
+  pdf: "https://arxiv.org/pdf/2608.26701"
+  tags: []
+-
   title: "Towards Expert-level Medical AI for Real-time Video Consultations"
   authors: "Mahvish Nagda*, Jihyeon Lee*, Matthew Thompson, Chunjong Park, Tim Strother, Valentin Liévin, Roma Ruparel, Akshay Goel, Teya Bergamaschi, Suhana Bedi, Meet Shah, Pavel Dubov, Liviu Panait, Toshiyuki Fukuzawa, Sam Schmidgall, Craig Schiff, Joseph Xu, Aliya Rysbek, Yana Lunts, Jan Freyberg, Rebecca Hemengway, Sunny Virmani, David Racz, Carey Radebaugh, Joëlle Barral, Kavi Goel, Dale R. Webster, Katherine Chou, Avinatan Hassidim, Yossi Matias, James Manyika, Gregory Wayne, Tao Tu, Yun Liu, Ethan Goh, Christina Chen, Ryutaro Tanno, Po-Hsuan Cameron Chen, Mike Schaekermann†, Anil Palepu†"
   year: "2026"

@@ -25,6 +25,10 @@
         "url": "https://www.nature.com/articles/s41586-026-10764-5"
       },
       {
+        "text": "The Lancet (Primary Care Feasibility)",
+        "url": "https://doi.org/10.1016/S0140-6736(26)01535-7"
+      },
+      {
         "text": "Nature Medicine (Multimodal AMIE)",
         "url": "https://www.nature.com/articles/s41591-026-04371-0"
       },
@@ -33,12 +37,28 @@
         "url": "https://www.nature.com/articles/s41591-025-04190-9"
       },
       {
+        "text": "Nature Medicine (Prospective Evidence)",
+        "url": "https://www.nature.com/articles/s41591-026-04639-5"
+      },
+      {
         "text": "NEJM AI (Oncology Care)",
         "url": "https://ai.nejm.org/doi/abs/10.1056/AIcs2500025"
       },
       {
-        "text": "Preprint (Primary Care Feasibility)",
-        "url": "https://arxiv.org/abs/2603.08448"
+        "text": "ML4H (ClinicalSense)",
+        "url": "https://openreview.net/forum?id=QwOFf0Lv3U"
+      },
+      {
+        "text": "Preprint (Gemini 4 in Medicine)",
+        "url": "https://arxiv.org/abs/2612.38225"
+      },
+      {
+        "text": "Preprint (Evidence-based Evaluation)",
+        "url": "https://arxiv.org/abs/2611.27007"
+      },
+      {
+        "text": "Preprint (Psychiatric Intake RL)",
+        "url": "https://arxiv.org/abs/2610.40476"
       },
       {
         "text": "Preprint (ResidencyRL)",
@@ -67,12 +87,20 @@
         "url": "https://research.google/blog/from-diagnosis-to-treatment-advancing-amie-for-longitudinal-disease-management/"
       },
       {
+        "text": "AMIE: Physician-Centered Oversight",
+        "url": "https://research.google/blog/enabling-physician-centered-oversight-for-amie/"
+      },
+      {
         "text": "AMIE: Nationwide Randomized Study",
         "url": "https://research.google/blog/collaborating-on-a-nationwide-randomized-study-of-ai-in-real-world-virtual-care/"
       },
       {
         "text": "AMIE: Real-time Audio-visual Consultations",
         "url": "https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations/"
+      },
+      {
+        "text": "AMIE: Real-world Primary Care Study",
+        "url": "https://research.google/blog/exploring-the-feasibility-of-conversational-diagnostic-ai-in-a-real-world-clinical-study/"
       }
     ]
   },

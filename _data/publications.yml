@@ -1,4 +1,46 @@
 -
+  title: "ClinicalSense: Building Visually Grounded Benchmarks for Clinical Video Perception"
+  authors: "Suhana Bedi*, Jihyeon Lee*, Ernest Lim, Bijal Rajput, Ethan Goh, Matthew Thompson, Abbi Ward, Christina Chen, Akshay Goel, Dale R. Webster, Avinatan Hassidim, Yossi Matias, Yun Liu, Po-Hsuan Cameron Chen, Mike Schaekermann, Anil Palepu"
+  year: "2026"
+  venue: "Machine Learning for Health (ML4H 2026)"
+  link: "https://openreview.net/forum?id=QwOFf0Lv3U"
+  pdf: "https://openreview.net/pdf?id=QwOFf0Lv3U"
+  tags:
+    - "Conference"
+    - "ML4H"
+-
+  title: "Conversational Diagnostic Artificial Intelligence in Ambulatory Primary Care: A Prospective Feasibility Study"
+  authors: "Peter G. Brodeur*, Jacob M. Koshy*, Anil Palepu*, Khaled Saab, Ava Homiar, Roma Ruparel, Charles Wu, Ryutaro Tanno, Joseph Xu, Amy Wang, David Stutz, Wei-Hung Weng, Hannah M. Ferrera, David Barrett, Lindsey Crowley, Jihyeon Lee, Spencer E. Rittner, Ellery Wulczyn, Selena K. Zhang, Elahe Vedadi, Christine G. Kohn, Kavita Kulkarni, Vinay Kadiyala, S. Sara Mahdavi, Wendy Du, Jessica M. Williams, David Feinbloom, Renee Wong, Tao Tu, Petar Sirkovic, Alessio Orlandi, Christopher Semturs, Yun Liu, Juraj Gottweis, Dale R. Webster, Joëlle Barral, Katherine Chou, Pushmeet Kohli, Avinatan Hassidim, Yossi Matias, James Manyika, Rob Fields, Jonathan X. Li, Marc L. Cohen†, Vivek Natarajan†, Mike Schaekermann†, Alan Karthikesalingam†, Adam Rodman†"
+  year: "2026"
+  venue: "The Lancet, 408(10565), 1732–1744"
+  link: "https://doi.org/10.1016/S0140-6736(26)01535-7"
+  doi: "10.1016/S0140-6736(26)01535-7"
+  pdf: "https://arxiv.org/pdf/2603.08448"
+  tags:
+    - "Journal"
+    - "The Lancet"
+-
+  title: "Prospective Evidence for Conversational Medical AI Is Hard, but Non-Negotiable"
+  authors: "Mike Schaekermann, Anil Palepu, Adam Rodman, Ami Parekh, Ethan Goh, Shekoofeh Azizi, Yun Liu, Sunny Virmani, Christina Chen, Dale R. Webster, Joëlle Barral, Avinatan Hassidim, Yossi Matias, Po-Hsuan Cameron Chen"
+  year: "2026"
+  venue: "Nature Medicine, 32(10)"
+  link: "https://www.nature.com/articles/s41591-026-04639-5"
+  doi: "10.1038/s41591-026-04639-5"
+  tags:
+    - "Journal"
+    - "Nature Medicine"
+-
+  title: "Accelerating Scientific Discovery with Co-Scientist"
+  authors: "Juraj Gottweis*, Wei-Hung Weng*, Alexander Daryin*, Tao Tu*, Petar Sirkovic*, Artiom Myaskovsky*, Grzegorz Glowaty*, Felix Weissenberger*, Alessio Orlandi*, Dan Popovici, Anil Palepu, Keran Rong, Ryutaro Tanno, Khaled Saab, Fan Zhang, Jacob Blum, Andrew Carroll, Kavita Kulkarni, Nenad Tomašev, Dina Zverinski, Ivor Rendulic, Elahe Vedadi, Florian Hasler, Luka Rimanic, Marina Boia, Ivan Budiselic, Ben Feinstein, Mathias Bellaiche, Tom Sheffer, Jan Freyberg, Jeremy Ratcliff, Ottavia Bertolli, Katherine Chou, Avinatan Hassidim, Burak Gokturk, Amin Vahdat, Yuan Guan, Vikram Dhillon, Eeshit Dhaval Vaishnav, Byron Lee, Tiago R. D. Costa, José R. Penadés, Gary Peltz, Yossi Matias, James Manyika, Demis Hassabis, Yunhan Xu, Pushmeet Kohli†, Annalisa Pawlosky†, Alan Karthikesalingam†, Vivek Natarajan†"
+  year: "2026"
+  venue: "Nature, 655(8122), 487–496"
+  link: "https://www.nature.com/articles/s41586-026-10644-y"
+  doi: "10.1038/s41586-026-10644-y"
+  pdf: "https://arxiv.org/pdf/2502.18864"
+  tags:
+    - "Journal"
+    - "Nature"
+-
   title: "Towards Conversational AI for Disease Management"
   authors: "Valentin Liévin*, Anil Palepu*, Wei-Hung Weng, Khaled Saab, David Stutz, Yong Cheng, Kavita Kulkarni, S. Sara Mahdavi, Joëlle Barral, Dale R. Webster, Katherine Chou, Avinatan Hassidim, Yossi Matias, James Manyika, Ryutaro Tanno, Vivek Natarajan, Adam Rodman, Tao Tu, Alan Karthikesalingam†, Mike Schaekermann†"
   year: "2026"
@@ -56,9 +98,9 @@
   title: "AI mirrors experimental science to uncover a mechanism of gene transfer crucial to bacterial evolution"
   authors: "José R. Penadés*, Juraj Gottweis*, Lingchen He, Jonasz B. Patkowski, Alexander Daryin, Wei-Hung Weng, Tao Tu, Anil Palepu, Artiom Myaskovsky, Annalisa Pawlosky, Vivek Natarajan, Alan Karthikesalingam, Tiago R. D. Costa"
   year: "2025"
-  venue: "Cell"
-  link: "https://www.cell.com"
-  doi: "10.1016/j.cell.2025.01.000"
+  venue: "Cell, 188(23), 6654–6665"
+  link: "https://doi.org/10.1016/j.cell.2025.08.018"
+  doi: "10.1016/j.cell.2025.08.018"
   pdf: "https://www.biorxiv.org/content/10.1101/2025.02.19.639094v1.full.pdf"
   tags:
     - "Journal"
